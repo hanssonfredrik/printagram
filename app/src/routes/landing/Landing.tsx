@@ -130,6 +130,15 @@ export function Landing() {
         </div>
       </section>
 
+      <section className={s.section}>
+        <h2 className="h2" style={{ marginBottom: 8 }}>
+          {tl.captions.title}
+        </h2>
+        <p className="muted pretty" style={{ maxWidth: 680 }}>
+          <Rich text={tl.captions.text} />
+        </p>
+      </section>
+
       <section id="pricing" className={s.section}>
         <h2 className="h2" style={{ marginBottom: 8 }}>
           {tl.pricing.title}

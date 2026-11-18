@@ -23,7 +23,9 @@ export type GuideKey =
   | 'guideYearBook'
   | 'guideGift'
   | 'guideChristmas'
-  | 'guideCompare';
+  | 'guideCompare'
+  | 'guideImportStopped'
+  | 'guideInstagramPdf';
 
 export interface PublicPage {
   paths: Record<Lang, string>;
@@ -36,21 +38,21 @@ export interface PublicPage {
 }
 
 export const PAGES: Record<PageKey, PublicPage> = {
-  landing: { paths: { en: '/', sv: '/sv' }, priority: 1, updated: '2026-10-25' },
-  pricing: { paths: { en: '/pricing', sv: '/sv/priser' }, priority: 0.8, updated: '2026-10-30' },
+  landing: { paths: { en: '/', sv: '/sv' }, priority: 1, updated: '2026-11-18' },
+  pricing: { paths: { en: '/pricing', sv: '/sv/priser' }, priority: 0.8, updated: '2026-11-18' },
   about: { paths: { en: '/about', sv: '/sv/om' }, priority: 0.6, updated: '2026-10-05' },
-  guides: { paths: { en: '/guides', sv: '/sv/guider' }, priority: 0.7, updated: '2026-10-25' },
+  guides: { paths: { en: '/guides', sv: '/sv/guider' }, priority: 0.7, updated: '2026-11-18' },
   guideInstagramBook: {
     paths: { en: '/guides/instagram-photo-book', sv: '/sv/guider/fotobok-av-instagram' },
     priority: 0.8,
     published: '2026-09-30',
-    updated: '2026-10-05',
+    updated: '2026-11-18',
   },
   guideInstagramExport: {
     paths: { en: '/guides/download-instagram-data', sv: '/sv/guider/ladda-ner-instagram-data' },
     priority: 0.8,
     published: '2026-09-30',
-    updated: '2026-10-05',
+    updated: '2026-11-18',
   },
   guideExportProblems: {
     paths: {
@@ -59,7 +61,7 @@ export const PAGES: Record<PageKey, PublicPage> = {
     },
     priority: 0.6,
     published: '2026-10-05',
-    updated: '2026-10-05',
+    updated: '2026-11-18',
   },
   guideSaveInstagram: {
     paths: {
@@ -68,43 +70,43 @@ export const PAGES: Record<PageKey, PublicPage> = {
     },
     priority: 0.7,
     published: '2026-10-25',
-    updated: '2026-10-25',
+    updated: '2026-11-18',
   },
   guideGooglePhotos: {
     paths: { en: '/guides/google-photos-photo-book', sv: '/sv/guider/fotobok-fran-google-foto' },
     priority: 0.7,
     published: '2026-10-30',
-    updated: '2026-10-30',
+    updated: '2026-11-18',
   },
   guidePrint: {
     paths: { en: '/guides/print-your-photo-book', sv: '/sv/guider/skriv-ut-din-fotobok' },
     priority: 0.7,
     published: '2026-09-30',
-    updated: '2026-10-05',
+    updated: '2026-11-18',
   },
   guidePrintPhotos: {
     paths: { en: '/guides/print-instagram-photos', sv: '/sv/guider/skriva-ut-instagrambilder' },
     priority: 0.7,
     published: '2026-10-05',
-    updated: '2026-10-05',
+    updated: '2026-11-18',
   },
   guideYearBook: {
     paths: { en: '/guides/yearly-photo-book', sv: '/sv/guider/arsbok-fotobok' },
     priority: 0.7,
     published: '2026-10-05',
-    updated: '2026-10-05',
+    updated: '2026-11-18',
   },
   guideGift: {
     paths: { en: '/guides/photo-book-gift', sv: '/sv/guider/fotobok-som-present' },
     priority: 0.7,
     published: '2026-10-05',
-    updated: '2026-10-05',
+    updated: '2026-11-18',
   },
   guideChristmas: {
     paths: { en: '/guides/christmas-photo-book', sv: '/sv/guider/fotobok-julklapp' },
     priority: 0.8,
     published: '2026-10-25',
-    updated: '2026-10-25',
+    updated: '2026-11-18',
   },
   guideCompare: {
     paths: {
@@ -113,14 +115,29 @@ export const PAGES: Record<PageKey, PublicPage> = {
     },
     priority: 0.8,
     published: '2026-10-05',
-    updated: '2026-10-25',
+    updated: '2026-11-18',
+  },
+  guideImportStopped: {
+    paths: {
+      en: '/guides/instagram-import-stopped-working',
+      sv: '/sv/guider/instagram-import-slutade-fungera',
+    },
+    priority: 0.7,
+    published: '2026-11-18',
+    updated: '2026-11-18',
+  },
+  guideInstagramPdf: {
+    paths: { en: '/guides/instagram-to-pdf', sv: '/sv/guider/instagram-till-pdf' },
+    priority: 0.7,
+    published: '2026-11-18',
+    updated: '2026-11-18',
   },
   privacy: {
     paths: { en: '/privacy', sv: '/sv/integritet' },
     priority: 0.3,
     updated: '2026-10-05',
   },
-  terms: { paths: { en: '/terms', sv: '/sv/villkor' }, priority: 0.3, updated: '2026-10-02' },
+  terms: { paths: { en: '/terms', sv: '/sv/villkor' }, priority: 0.3, updated: '2026-11-18' },
 };
 
 /**

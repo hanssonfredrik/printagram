@@ -5,14 +5,14 @@ export const seo: Messages['seo'] = {
   locale: 'sv_SE',
   pages: {
     landing: {
-      title: 'Inbunden: fotobok från ditt Instagram, som tryckfärdig PDF',
+      title: 'Inbunden: fotobok av ditt Instagram som tryckfärdig PDF',
       description:
-        'Gör en fotobok av dina Instagram-inlägg. Välj bilderna, vi gör layouten och du laddar ner en tryckfärdig PDF till ett fast pris.',
+        'Gör en fotobok av dina Instagram-inlägg, med bildtexter och datum. Välj bilderna, vi gör layouten och du laddar ner en tryckfärdig PDF. Ett fast pris.',
     },
     pricing: {
       title: 'Priser: ett fast pris för din fotobok som PDF',
       description:
-        'Vad en fotobok från Inbunden kostar: ett fast pris för den tryckfärdiga PDF:en, oavsett antal sidor. Vad som ingår, vad trycket kostar och hur det jämför sig.',
+        'Vad en fotobok från Inbunden kostar: ett fast pris för den tryckfärdiga PDF:en, oavsett antal sidor. Vad som ingår och vad trycket kostar.',
     },
     about: {
       title: 'Om Inbunden',
@@ -31,7 +31,8 @@ export const seo: Messages['seo'] = {
     },
     terms: {
       title: 'Användarvillkor',
-      description: 'Villkoren för att använda Inbunden och köpa en fotobok som PDF.',
+      description:
+        'Villkoren för att använda Inbunden och köpa en fotobok som PDF: betalning, leverans av filen och återbetalning.',
     },
   },
   organizationDescription:

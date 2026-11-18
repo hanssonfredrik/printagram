@@ -5,9 +5,9 @@ export const seo = {
   locale: 'en_GB',
   pages: {
     landing: {
-      title: 'Inbunden: a photo book from your Instagram, as a print-ready PDF',
+      title: 'Inbunden: Instagram photo book as a print-ready PDF',
       description:
-        'Turn your Instagram posts into a photo book. Pick the photos, we lay out the pages and you download a print-ready PDF for one flat price.',
+        'Turn your Instagram posts into a photo book with captions and dates. Pick the photos, we lay out the pages, you download a print-ready PDF. One flat price.',
     },
     pricing: {
       title: 'Pricing: one flat price for your photo book PDF',
@@ -31,7 +31,8 @@ export const seo = {
     },
     terms: {
       title: 'Terms of use',
-      description: 'The terms for using Inbunden and buying a photo book PDF.',
+      description:
+        'The terms for using Inbunden and buying a photo book PDF: payment, delivery of the file and refunds.',
     },
   },
   organizationDescription:

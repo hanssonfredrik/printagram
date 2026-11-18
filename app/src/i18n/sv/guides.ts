@@ -19,20 +19,21 @@ export const guides: Messages['guides'] = {
   },
   items: {
     guideInstagramBook: {
-      title: 'Så gör du en fotobok av ditt Instagram',
+      title: 'Fotobok av Instagram med bildtexter: så gör du',
       description:
-        'Gör en fotobok av dina Instagram-inlägg: få ut bilderna ur Instagram, välj inläggen, justera layouten och ladda ner en tryckfärdig PDF.',
-      lead: 'För att göra en fotobok av Instagram behöver du bilderna ut ur Instagram, ett sätt att välja inläggen och en layout som håller i tryck. Med Inbunden laddar du upp din Instagram-export, väljer inläggen och laddar ner en tryckfärdig PDF. Det tar några minuter, plus den tid Instagram behöver för att ta fram exporten.',
+        'Gör en fotobok av dina Instagram-inlägg, med bildtexter och datum: få ut bilderna, välj inläggen, justera layouten och ladda ner en tryckfärdig PDF.',
+      lead: 'För att göra en fotobok av Instagram behöver du tre saker: bilderna ut ur Instagram, ett sätt att välja inläggen och en layout som håller i tryck. Med Inbunden laddar du upp din Instagram-export, bockar för inläggen du vill ha och laddar ner en tryckfärdig PDF för {price}, med bildtexter och datum under bilderna om du vill. Själva boken gör du på under en timme. Innan dess behöver Instagram några timmar till ett par dagar för att ta fram exporten.',
+      howToSteps: 5,
       sections: [
         {
           title: 'Steg 1: Få ut bilderna ur Instagram',
           paragraphs: [
-            'Instagram har ingen knapp för att trycka en bok, så bilderna måste ut först. Det finns två sätt, och inget av dem kräver ditt Instagram-lösenord:',
+            'Instagram har ingen knapp för att trycka en bok, så bilderna måste ut först. Inget av sätten nedan kräver ditt Instagram-lösenord:',
           ],
           bullets: [
-            'Dataexport: be Instagram om en kopia av dina inlägg och ladda upp ZIP-filen du får via mejl. Det fungerar för alla konton, även privata. Instagram behöver några timmar till ett par dagar för att ta fram den. [Så laddar du ner din Instagram-data](guideInstagramExport) visar varje steg.',
+            'Dataexport: be Instagram om en kopia av dina inlägg och ladda upp ZIP-filen du får via mejl. Det fungerar för alla konton, även privata, och det är den enda vägen som tar med bildtexterna och de riktiga publiceringsdatumen. Instagram behöver några timmar till ett par dagar för att ta fram den. [Så laddar du ner din Instagram-data](guideInstagramExport) visar varje steg.',
             {
-              text: 'Google Foto: be Instagram skicka en kopia av dina inlägg till Google Foto och välj dem sedan i Googles egen bildväljare. Bildtexter och gillningar följer inte med den vägen.',
+              text: 'Google Foto: be Instagram skicka en kopia av dina inlägg till Google Foto och välj dem sedan i Googles egen bildväljare. Det går fortare, men bildtexterna följer inte med. Se [guiden om Google Foto](guideGooglePhotos).',
               when: 'googlePhotos',
             },
             {
@@ -68,14 +69,49 @@ export const guides: Messages['guides'] = {
         {
           title: 'Steg 4: Ladda ner den tryckfärdiga PDF:en',
           paragraphs: [
-            'Förhandsvisningen är exakt det som trycks. När du är nöjd betalar du en gång och laddar ner en högupplöst PDF. Varje sida har 4 mm utfall och en trimbox. Bilderna bäddas in som originalfilerna, utan omkomprimering, och färgerna är märkta som sRGB, så att ett tryckeri kan trycka filen som den är.',
+            'Förhandsvisningen är exakt det som trycks. När du är nöjd betalar du {price} en gång och laddar ner en högupplöst PDF. Varje sida har 4 mm utfall och en trimbox. Bilderna bäddas in som originalfilerna, utan omkomprimering, och färgerna är märkta som sRGB, så att ett tryckeri kan trycka filen som den är.',
             'Instagram sparar bilder i upp till 1080 pixlars bredd. Det ser bra ut när en bild tar en halv eller en kvarts sida, men kan bli mjukt över en hel sida. Förhandsvisningen varnar för bilder som är för små för sin plats, innan du betalar.',
           ],
         },
         {
-          title: 'Steg 5: Skriv ut den',
+          title: 'Steg 5: Tryck den',
           paragraphs: [
-            'Ta PDF:en till valfritt tryckeri eller en fotobokstjänst på nätet som tar emot PDF-filer. Guiden om att [skriva ut din fotobok](guidePrint) går igenom vilka inställningar du ska be om. Tryckta böcker från Inbunden kommer snart.',
+            'Ta PDF:en till valfritt tryckeri eller en tjänst på nätet som trycker böcker från PDF. Guiden om att [trycka en fotobok från PDF](guidePrint) nämner tryckerier vid namn och går igenom vilka inställningar du ska be om. Tryckta böcker från Inbunden kommer snart.',
+          ],
+        },
+        {
+          title: 'Ett exempel: ett år på 120 bilder',
+          paragraphs: [
+            'Säg att du lade upp 120 bilder förra året. Du begär exporten en söndagskväll och mejlet från Instagram kommer nästa morgon. Du laddar upp ZIP-filen, bockar för de tolv månaderna och bockar ur ett dussin bilder som inte hör hemma i en bok.',
+            'Inbunden lägger ut resten i datumordning. Med en till fyra bilder per sida blir det ungefär 40 till 60 sidor. Du gör varje årstids bästa bild till en helsida, lägger till en textsida med årtalet efter omslaget och slår på bildtexterna. En halvtimme senare betalar du {price} och laddar ner PDF:en. Ett år med 300 bilder hade kostat lika mycket.',
+          ],
+        },
+        {
+          title: 'Med bildtexter, eller utan',
+          paragraphs: [
+            'Bildtexterna är det som skiljer en bok av Instagram från en hög med bilder: de berättar vilka som var med och vad du tänkte. Dataexporten innehåller bildtext och datum för varje inlägg, och Inbunden kan trycka dem under bilderna. Ett reglage slår av eller på dem för hela boken, så du kan jämföra båda varianterna i förhandsvisningen innan du bestämmer dig.',
+            'En bildtext får upp till två rader under sin bild, och längre texter kapas där. Hashtaggar följer med som du skrev dem, så läs igenom förhandsvisningen om du taggar mycket.',
+          ],
+        },
+        {
+          title: 'Ingen app att installera',
+          paragraphs: [
+            'Inbunden körs i webbläsaren, i mobilen eller på datorn. Du kan begära exporten i Instagram-appen, ladda ner ZIP-filen på en dator och bygga boken där. Börjar du på en enhet och vill fortsätta på en annan ber du om en återvändarlänk via mejl och fortsätter där du slutade.',
+          ],
+        },
+        {
+          title: 'Om något går fel',
+          bullets: [
+            'Exporten kom som HTML, eller saknar inlägg: formatet ska vara JSON och Inlägg ska vara ibockat. [Problem med Instagram-exporten](guideExportProblems) går igenom varje fall.',
+            'Mejlet från Instagram kom aldrig: titta under Tillgängliga nedladdningar i Exportera din information, och i skräpposten.',
+            'En bild ser mjuk ut i förhandsvisningen: ge den en mindre plats, till exempel en sida med två eller fyra bilder.',
+            'Ordningen är fel: dra bilderna eller sidorna på plats. Exporten behåller publiceringsdatumen, så det händer mest med bilder som valts från Google Foto.',
+          ],
+        },
+        {
+          title: 'Vad det kostar',
+          paragraphs: [
+            'PDF:en kostar {price} per bok, oavsett antal bilder och sidor, utan prenumeration. Trycket betalar du till det tryckeri du väljer, och priset beror på format, sidantal och bindning. [Priser](pricing) har detaljerna, och [jämförelsen](guideCompare) visar vad andra fotobokstjänster för Instagram tar.',
           ],
         },
       ],
@@ -85,20 +121,36 @@ export const guides: Messages['guides'] = {
           a: 'Ja. Instagrams dataexport fungerar för privata konton, och ditt konto förblir privat.',
         },
         {
-          q: 'Kommer bildtexter och datum med?',
-          a: 'Bara om du vill. Du kan visa bildtexter och datum under bilderna eller låta bli, för hela boken.',
+          q: 'Kan jag få en fotobok med text under bilderna?',
+          a: 'Ja. Ladda upp Instagrams dataexport och slå på bildtexter. Varje bildtext trycks under sin bild, med datum om du vill.',
+        },
+        {
+          q: 'Behöver jag ett kreatörs- eller företagskonto?',
+          a: 'Nej. Dataexporten fungerar även för personliga konton. Tjänster som ansluter direkt till Instagram kräver ett kreatörs- eller företagskonto, eftersom Instagram inte längre låter appar läsa personliga konton. Se [varför importen från Instagram slutade fungera](guideImportStopped).',
+        },
+        {
+          q: 'Hur lång tid tar det att göra en fotobok av Instagram?',
+          a: 'Själva boken tar under en timme. Innan dess behöver Instagram några timmar, ibland en dag eller två, för att ta fram exporten.',
+        },
+        {
+          q: 'Hur många bilder får plats i boken?',
+          a: 'Upp till 999 bilder i en bok. PDF:en kostar lika mycket med 30 bilder som med 900.',
         },
         {
           q: 'Fungerar videor?',
           a: 'En bok är tryckt, så Inbunden använder dina bilder. Videor och Reels kommer inte med i boken.',
         },
+        {
+          q: 'Kan jag göra en bok av någon annans Instagram?',
+          a: 'Bara om personen begär exporten från sitt eget konto och skickar ZIP-filen till dig. Instagram låter dig bara ladda ner dina egna inlägg.',
+        },
       ],
     },
     guideInstagramExport: {
-      title: 'Så laddar du ner din Instagram-data (bilder och inlägg)',
+      title: 'Ladda ner alla dina bilder från Instagram',
       description:
         'Steg för steg: begär en kopia av dina Instagram-inlägg i Kontocenter, välj rätt format och kvalitet och ladda ner ZIP-filen när Instagram mejlar dig.',
-      lead: 'Du kan ladda ner allt du har lagt upp på Instagram via Kontocenter → Din information och dina behörigheter → Exportera din information. Välj Inlägg, hela perioden, JSON och högsta mediekvalitet. Instagram mejlar sedan en nedladdningslänk, oftast inom några timmar. Länken fungerar i fyra dagar.',
+      lead: 'Du kan ladda ner allt du har lagt upp på Instagram via Kontocenter → Din information och dina behörigheter → Exportera din information. Välj Inlägg, hela perioden, JSON och högsta mediekvalitet. Instagram mejlar sedan en nedladdningslänk, oftast inom några timmar. Länken fungerar i fyra dagar. Inbunden läser ZIP-filen som den är och gör en fotobok av dina inlägg.',
       sections: [
         {
           title: 'Innan du börjar',
@@ -122,10 +174,23 @@ export const guides: Messages['guides'] = {
             'Instagram tar fram filen och mejlar dig när den är klar. Det brukar ta några timmar, ibland en dag eller två, och officiellt kan det ta upp till 30 dagar. Nedladdningslänken fungerar bara i fyra dagar, så ladda ner ZIP-filen så fort mejlet kommer. Inget mejl? Kolla skräpposten, eller titta under Tillgängliga nedladdningar i Exportera din information.',
             'Ladda sedan upp ZIP-filen till Inbunden utan att packa upp den. Inbunden läser inläggen direkt ur filen och visar dem grupperade per månad.',
             'Fel format, inga inlägg eller en länk som har gått ut? Se [problem med Instagram-exporten och hur du löser dem](guideExportProblems).',
+            'Vill du hellre ha kopior på papper än en bok? Se [framkalla bilder från Instagram](guidePrintPhotos). Vill du ha allt i en fil? Se [Instagram till PDF](guideInstagramPdf).',
           ],
         },
       ],
       faq: [
+        {
+          q: 'Hur laddar man ner sin Instagram-data?',
+          a: 'Öppna Kontocenter i Instagram, gå till Din information och dina behörigheter och välj Exportera din information. Välj Inlägg, hela perioden, JSON och högsta mediekvalitet. Instagram mejlar en länk till en ZIP-fil.',
+        },
+        {
+          q: 'Kan jag ladda ner alla bilder från Instagram på en gång?',
+          a: 'Ja. Exporten ger dig alla bilder du har lagt upp i en ZIP-fil, med bildtexter och datum.',
+        },
+        {
+          q: 'Varför fungerar inte Instagram-exporten?',
+          a: 'Oftast var formatet HTML i stället för JSON, Inlägg var inte ibockat eller så hade länken gått ut efter fyra dagar. [Problem med Instagram-exporten](guideExportProblems) går igenom varje fall.',
+        },
         {
           q: 'Hur lång tid tar Instagrams dataexport?',
           a: 'Oftast några timmar, ibland en dag eller två. Instagram säger att det kan ta upp till 30 dagar.',
@@ -145,11 +210,65 @@ export const guides: Messages['guides'] = {
       ],
     },
     guideGooglePhotos: {
-      title: 'Så gör du en fotobok av bilder i Google Foto',
+      title: 'Fotobok från Google Foto: pris och alternativ',
       description:
-        'Gör en tryckfärdig fotobok som PDF av bilderna i Google Foto, även Instagram-inlägg du fört över dit. Vad som följer med och hur du väljer bra.',
-      lead: 'Bilder i Google Foto blir en fotobok i två steg: välj dem i Googles egen bildväljare och låt Inbunden göra layouten som en tryckfärdig PDF. Instagram kan också skicka en kopia av dina inlägg till Google Foto, vilket gör det här till den enklaste vägen för ett privat Instagram-konto: ingen ZIP att ladda ner, ingen väntan på mejl.',
+        'Vad Googles egna fotoböcker kostar, vilka format som finns och om de går att beställa i Sverige, och hur du i stället gör en tryckfärdig PDF av bilderna.',
+      lead: 'Google Foto säljer egna fotoböcker: en häftad bok på 7 tum eller en inbunden på 9 tum med 20 till 140 sidor. Du beställer i Tryckbutiken, och Sverige är ett av 30 länder dit Google skickar. Priset visas när du påbörjar en beställning. Vill du ha fler sidor, ett annat format eller en fil du kan trycka var som helst väljer du bilderna i Googles bildväljare och låter Inbunden göra en tryckfärdig PDF för {price}.',
       sections: [
+        {
+          title: 'Googles egna fotoböcker: format, sidor och pris',
+          table: {
+            caption: 'Fotoböcker från Google Foto, kontrollerat 18 november 2026',
+            head: ['', 'Häftad', 'Inbunden'],
+            rows: [
+              ['Format', '7 tum kvadratisk (ungefär 18 cm)', '9 tum kvadratisk (ungefär 23 cm)'],
+              ['Sidor', '20 till 140', '20 till 140'],
+              ['Titel på ryggen', 'Bara över 48 sidor', 'Ja'],
+              [
+                'Pris',
+                'Visas när du påbörjar en beställning. Google har sagt att häftade böcker börjar på 9,99 dollar',
+                'Visas när du påbörjar en beställning',
+              ],
+            ],
+            note: 'Format och sidantal kommer från Googles hjälpsida den 18 november 2026. Hjälpsidan säger bara att priset varierar och listar inga priser, så uppgiften om häftade böcker är från ett blogginlägg från Google 2021 och kan ha ändrats.',
+          },
+        },
+        {
+          title: 'Var du kan beställa och hur lång tid det tar',
+          paragraphs: [
+            'Googles hjälpsida listar 30 länder: USA, Kanada, Storbritannien och 27 EU-länder, bland dem Sverige, Danmark och Finland. Norge och Island finns inte med.',
+            'Tryckningen tar 2 till 4 arbetsdagar. Frakten tar sedan 9 till 11 arbetsdagar med Economy eller 4 till 7 med Priority, och Google garanterar inte datumen. Du kan avbeställa inom två timmar.',
+          ],
+        },
+        {
+          title: 'Så beställer du, och var utkasten hamnar',
+          paragraphs: [
+            'En bok du har påbörjat sparas som utkast när du trycker på Klar. Utkast och tidigare beställningar finns i Tryckbutiken. Ett utkast som du inte har ändrat på 90 dagar raderas automatiskt.',
+          ],
+          steps: [
+            {
+              title: 'Öppna Tryckbutiken',
+              text: 'På webben: photos.google.com, sedan Tryckbutik och Fotoböcker. I Android-appen: Skapa, sedan Fotoböcker, utskrifter med mera. Menyerna kan heta lite olika beroende på version.',
+            },
+            {
+              title: 'Välj minst 20 bilder',
+              text: 'Välj att skapa en fotobok och bocka för bilderna, eller utgå från ett album.',
+            },
+            {
+              title: 'Välj format och omslag och gå till kassan',
+              text: 'Välj häftad eller inbunden, bekräfta adress och frakt och betala med Google Pay eller kort. Här visas priset.',
+            },
+          ],
+        },
+        {
+          title: 'När en PDF från Inbunden passar bättre',
+          bullets: [
+            'Du vill ha fler än 140 sidor i en bok. En bok från Inbunden rymmer upp till 999 bilder och hur många sidor som helst.',
+            'Du vill ha en större bok: 21 × 21 cm eller 21 × 28 cm, tryckt på det papper och med den bindning du väljer.',
+            'Du vill ha dina Instagram-inlägg i datumordning med bildtexter under bilderna. Använd [Instagram-exporten](guideInstagramExport) för det.',
+            'Du vill ha filen innan du trycker. Hos Google kan du ladda ner en PDF av boken först när du har beställt den.',
+          ],
+        },
         {
           title: 'Två sätt bilder hamnar i Google Foto',
           paragraphs: [
@@ -227,12 +346,28 @@ export const guides: Messages['guides'] = {
         {
           title: 'Andra sätt att trycka från Google Foto',
           paragraphs: [
-            'Google Foto har en egen tryckbutik i vissa länder (leta efter Tryckbutik i appen). Den trycker en bok som Google formger av bilderna du väljer, och boken skickas hem till dig; du får ingen fil. De flesta fotobokstjänster tar också emot bilder som laddas upp från Google Foto eller mobilen, och du bygger boken i deras redigerare.',
-            'Inbunden ger dig en tryckfärdig PDF i stället: du väljer var den ska tryckas, och priset är detsamma oavsett antal sidor. [Guiden om att trycka](guidePrint) listar vad du ska be tryckeriet om, och [jämförelsen](guideCompare) går igenom de andra tjänsterna.',
+            'Utöver Googles egna böcker tar de flesta fotobokstjänster emot bilder som laddas upp från Google Foto eller mobilen, och du bygger boken i deras redigerare.',
+            'Inbunden ger dig en tryckfärdig PDF: du väljer var den ska tryckas, och priset är detsamma oavsett antal sidor. [Guiden om att trycka](guidePrint) nämner tryckerier som tar emot en PDF, och [jämförelsen](guideCompare) går igenom de andra tjänsterna.',
           ],
         },
       ],
       faq: [
+        {
+          q: 'Vad kostar en fotobok från Google Foto?',
+          a: 'Google har ingen offentlig prislista. Hjälpsidan säger att priset varierar, och det visas när du påbörjar en beställning. Google har sagt att häftade böcker börjar på 9,99 dollar. Kontrollerat 18 november 2026.',
+        },
+        {
+          q: 'Går det att beställa Googles fotobok i Sverige?',
+          a: 'Ja. Sverige är ett av de 30 länder Google listar, liksom Danmark och Finland. Norge finns inte med.',
+        },
+        {
+          q: 'Var hittar jag mina utkast till fotoböcker i Google Foto?',
+          a: 'I Tryckbutiken i Google Foto, tillsammans med dina tidigare beställningar. Ett utkast som inte ändras på 90 dagar raderas automatiskt.',
+        },
+        {
+          q: 'Kan jag ladda ner en fotobok från Google som PDF?',
+          a: 'Bara en bok du har beställt: öppna den under Tidigare beställningar i Tryckbutiken på en dator och välj att ladda ner bokens PDF. Vill du ha en PDF att trycka var du vill utan att först beställa från Google gör du boken med Inbunden.',
+        },
         {
           q: 'Ser Inbunden hela mitt Google Foto-bibliotek?',
           a: 'Nej. Googles bildväljare delar bara de bilder du bockar för. Inbunden kan inte bläddra, söka eller lista något annat, och åtkomsten upphör av sig själv inom en timme.',
@@ -256,11 +391,56 @@ export const guides: Messages['guides'] = {
       ],
     },
     guidePrint: {
-      title: 'Så skriver du ut din fotobok som PDF',
+      title: 'Trycka fotobok från PDF: så skriver du ut den',
       description:
-        'Var och hur du trycker en fotobok från PDF: vad du ska säga till tryckeriet om format, utfall och färg, och hur du väljer papper och bindning.',
-      lead: 'En PDF från Inbunden är tryckfärdig som den är: varje sida har det färdiga formatet plus 4 mm utfall, och färgerna är märkta som sRGB. Skicka den till ett tryckeri eller en fotobokstjänst på nätet som tar emot PDF-filer. Berätta för dem vilket skuret format det är (210 × 210 mm eller 210 × 280 mm), att utfallet redan finns med, och vilket papper och vilken bindning du vill ha.',
+        'Var du kan trycka en fotobok från en egen PDF i Sverige, vad det kostar, vad tryckeriet behöver veta om format och utfall, och hur du skriver ut den hemma.',
+      lead: 'En fotobok som PDF kan du trycka hos ett tryckeri som tar emot egna tryckfärdiga filer, till exempel Fotoklok, Crimson eller Solentro, eller hos ett digitaltryckeri där du bor. En PDF från Inbunden är tryckfärdig som den är: varje sida har det färdiga formatet (210 × 210 mm eller 210 × 280 mm) plus 4 mm utfall, och färgerna är märkta som sRGB. Berätta för tryckeriet vilket format det är, att utfallet redan finns med, och vilket papper och vilken bindning du vill ha.',
       sections: [
+        {
+          title: 'Tryckerier i Sverige som tar emot en egen PDF',
+          paragraphs: [
+            'De här tre skriver på sina webbplatser att de trycker fotoböcker från kundens egen PDF. Inget av dem har 210 × 210 mm som standardformat, så läs avsnittet om format nedan innan du beställer.',
+          ],
+          table: {
+            caption: 'Trycka fotobok från egen PDF, kontrollerat 18 november 2026',
+            head: ['Tryckeri', 'Minsta antal', 'Pris', 'Leveranstid', 'Format och filkrav'],
+            rows: [
+              [
+                'Fotoklok',
+                '3 exemplar',
+                '200 × 200 mm: häftad 239 kr med 28 sidor, inbunden 279 kr med 20 sidor, sedan 6 kr per sida',
+                'Produktion 2 till 5 arbetsdagar plus frakt. Frakt 49 till 79 kr, eller hämta i Skene',
+                '200 × 200 eller 200 × 280 mm. Sidantalet ska vara delbart med 4, högst 200 sidor. Omslaget gör du i deras redigerare',
+              ],
+              [
+                'Crimson',
+                'Anges inte',
+                'Offert utifrån format, material och antal',
+                'Anges inte. Gratis att hämta i Hägersten, Stockholm',
+                'Mallar för 20 × 20, 28 × 28, A4 och A5. RGB och utfall på 2 mm',
+              ],
+              [
+                'Solentro',
+                'Anges inte',
+                'Offert för eget material',
+                'Normalt 1 till 2 veckor. Frakt 79 kr för en bok',
+                '18,5 × 18,5 cm, 20 × 27 cm eller eget format. PDF med enkelsidor och utfall på 5 mm (3 mm godtas)',
+              ],
+            ],
+            note: 'Uppgifterna kommer från varje tryckeris egen webbplats den 18 november 2026. Priserna är per exemplar utan frakt och ändras. Fråga tryckeriet innan du beställer, särskilt om format och omslag.',
+          },
+        },
+        {
+          title: 'Få formatet att stämma',
+          paragraphs: [
+            'Sidorna i PDF:en är 210 × 210 mm eller 210 × 280 mm efter skärning. Många tryckerier har 200 mm eller A4 som standard. Det finns tre sätt att lösa det:',
+          ],
+          bullets: [
+            'Be om eget format. Ett digitaltryckeri kan ofta skära till 210 × 210 mm eller 210 × 280 mm, och då trycks filen i 100 %.',
+            'Skala den kvadratiska boken till 200 × 200 mm. Be tryckeriet skala sidorna till 95 %. Proportionerna är desamma, så inget beskärs, och utfallet räcker fortfarande.',
+            'Den stående boken (210 × 280 mm) har samma bredd som A4, så ett tryckeri som trycker A4 kan skära ner höjden. Den passar däremot inte 200 × 280 mm utan att beskäras, så fråga först.',
+          ],
+        },
         {
           title: 'Vad PDF:en innehåller',
           bullets: [
@@ -275,11 +455,15 @@ export const guides: Messages['guides'] = {
           steps: [
             {
               title: 'Format och utfall',
-              text: '"Skuret format 210 × 210 mm (eller 210 × 280 mm), 4 mm utfall ingår, trimbox satt." Be dem att inte skala sidorna.',
+              text: '"Skuret format 210 × 210 mm (eller 210 × 280 mm), 4 mm utfall ingår, trimbox satt." Om de skalar, be dem skala lika mycket på bredden och höjden.',
             },
             {
               title: 'Färg',
               text: '"RGB med sRGB-profil. Konvertera gärna till er tryckprofil." De flesta fototryckerier gör det automatiskt.',
+            },
+            {
+              title: 'Sidantal',
+              text: 'Fråga om sidantalet måste vara delbart med 4. Lägg i så fall till en eller ett par textsidor i Inbunden innan du laddar ner PDF:en.',
             },
             {
               title: 'Bindning',
@@ -291,26 +475,46 @@ export const guides: Messages['guides'] = {
             },
             {
               title: 'Omslag',
-              text: 'Omslaget är första sidan i PDF:en. För en inbunden bok med tryckt omslag runt pärmarna behöver många tryckerier en separat omslagsfil med rygg. Fråga vad de behöver.',
+              text: 'Omslaget är första sidan i PDF:en. För en inbunden bok med tryckt omslag runt pärmarna behöver många tryckerier en separat omslagsfil med rygg, eller så gör du omslaget i deras eget verktyg. Fråga vad de behöver.',
             },
           ],
         },
         {
-          title: 'Skriva ut hemma eller på tryckeri?',
+          title: 'Trycka i Stockholm, Göteborg eller Malmö',
           paragraphs: [
-            'Hemskrivare skriver sällan ut ända ut till kanten och kan inte binda. För en bok du vill spara ger ett tryckeri eller en fotobokstjänst på nätet ett betydligt bättre resultat. Tryckta böcker från Inbunden kommer snart.',
-            'Vill du hellre ha lösa kopior än en bok? Se [så skriver du ut dina Instagram-bilder](guidePrintPhotos). Osäker på vilken tjänst du ska välja? Se [fotobokstjänster för Instagram jämförda](guideCompare).',
+            'Vill du ha boken fort och slippa frakten kan du gå till ett digitaltryckeri där du bor. Sök på "digitaltryck" eller "trycka bok" och din stad, mejla PDF:en och be om pris på ett exemplar. I Stockholm kan du hämta beställningar hos Crimson i Hägersten. Fotoklok har utlämning i Skene i Västergötland.',
+            'Tryckerier som mest trycker för företag tar ofta en startkostnad, så ett enda exemplar kan kosta mer än hos en fotobokstjänst. Be om pris på två eller tre exemplar också.',
+          ],
+        },
+        {
+          title: 'Skriva ut PDF:en hemma som häfte',
+          paragraphs: [
+            'En tunn bok går att skriva ut själv om skrivaren klarar dubbelsidig utskrift. I Adobe Acrobat väljer du Skriv ut och sedan Häfte (Booklet) bland valen för sidstorlek och hantering. Då läggs sidorna i rätt ordning för att vikas och häftas i ryggen. På Mac kan utskriftsdialogen ha ett val för att skriva ut som häfte, om skrivaren skriver ut dubbelsidigt.',
+            'Hemskrivare skriver sällan ut ända ut i kanten, så utfallande bilder får en vit ram och sidorna blir mindre än 21 cm. För en bok du vill spara ger ett tryckeri ett betydligt bättre resultat. Tryckta böcker från Inbunden kommer snart.',
+            'Vill du hellre ha lösa kopior än en bok? Se [framkalla bilder från Instagram](guidePrintPhotos). Osäker på vilken tjänst du ska välja? Se [fotobokstjänster för Instagram jämförda](guideCompare).',
           ],
         },
       ],
       faq: [
         {
+          q: 'Var kan jag trycka en fotobok från en egen PDF?',
+          a: 'Fotoklok, Crimson och Solentro skriver att de trycker fotoböcker från kundens egen PDF (kontrollerat 18 november 2026). Ett digitaltryckeri där du bor kan också göra det. Fråga alltid om format, sidantal och omslag först.',
+        },
+        {
+          q: 'Vad kostar det att trycka en fotobok från PDF?',
+          a: 'Hos Fotoklok kostar en häftad bok i 200 × 200 mm 239 kr med 28 sidor och sedan 6 kr per sida, och minsta beställning är 3 exemplar. Crimson och Solentro lämnar offert. Kontrollerat 18 november 2026.',
+        },
+        {
+          q: 'Kan jag trycka bara ett exemplar?',
+          a: 'Det beror på tryckeriet. Fotoklok kräver minst 3 exemplar för en egen PDF. Många digitaltryckerier trycker ett enda, men styckpriset blir högre.',
+        },
+        {
           q: 'Kan jag trycka PDF:en på vilket tryckeri som helst?',
-          a: 'Ja. PDF:en följer de vanliga trycknormerna (trimbox, utfall, inbäddade bilder, sRGB-profil), så alla tryckerier som tar emot PDF-filer kan trycka den.',
+          a: 'PDF:en följer de vanliga trycknormerna (trimbox, utfall, inbäddade bilder, sRGB-profil), så tryckerier som tar emot PDF-filer kan trycka den. Det som skiljer sig åt är vilka format de erbjuder och hur de vill ha omslaget.',
         },
         {
           q: 'Varför blir det vita eller avskurna kanter?',
-          a: 'Oftast har sidorna skalats för att passa. Be tryckeriet att skriva ut i 100 % och skära vid trimboxen. De 4 mm utfall är till för att skäras bort.',
+          a: 'Oftast har sidorna skalats för att passa ett annat format. Be tryckeriet skära vid trimboxen. De 4 mm utfall är till för att skäras bort.',
         },
         {
           q: 'Blir mina Instagram-bilder skarpa i tryck?',
@@ -319,7 +523,7 @@ export const guides: Messages['guides'] = {
       ],
     },
     guideExportProblems: {
-      title: 'Problem med Instagram-exporten och hur du löser dem',
+      title: 'Instagram-exporten fungerar inte? Så löser du det',
       description:
         'Kom Instagram-exporten som HTML, saknar den inlägg, går den inte att öppna eller är den för stor? Vad varje problem betyder och hur du löser det.',
       lead: 'De flesta problem med Instagrams dataexport beror på tre inställningar: formatet ska vara JSON, Inlägg ska vara ibockat och ZIP-filen ska laddas ner inom fyra dagar. Om något av det blev fel begär du en ny export med rätt inställningar. Det tar bara ett par minuter att be om.',
@@ -385,48 +589,96 @@ export const guides: Messages['guides'] = {
       ],
     },
     guidePrintPhotos: {
-      title: 'Så skriver du ut dina Instagram-bilder',
+      title: 'Framkalla bilder från Instagram: format och pris',
       description:
-        'Skriv ut dina Instagram-bilder som lösa kopior eller som en bok: hur du får ut bilderna, i vilken storlek de blir bra och var du trycker dem.',
-      lead: 'För att skriva ut dina Instagram-bilder laddar du först ner dem med Instagrams dataexport. Instagram sparar bilder i upp till 1080 pixlars bredd, vilket blir skarpt upp till ungefär 10 × 10 cm och helt okej upp till ungefär 13 × 13 cm. Är det fler än en handfull bilder är en fotobok lättare att spara än en hög med kopior.',
+        'Vilket format och vilken storlek som blir skarp när du framkallar Instagram-bilder, vad kvadratiska kopior kostar hos svenska fotolabb och när en bok är bättre.',
+      lead: 'För att framkalla bilder från Instagram laddar du först ner dem, antingen en och en från mobilen eller alla på en gång med Instagrams dataexport. Instagram sparar bilderna 1080 pixlar breda, vilket blir skarpt i 10 × 10 cm och bra upp till ungefär 13 × 13 cm. Kvadratiska kopior i 10 × 10 cm kostar från ungefär 1,40 till 4 kr styck hos svenska fotolabb, plus frakt. Är det fler än en handfull bilder är en fotobok lättare att spara än en hög med kopior.',
       sections: [
         {
           title: 'Steg 1: Få ut bilderna ur Instagram',
           paragraphs: [
-            'Instagram har ingen utskriftsknapp. Det säkra sättet att få ut alla dina bilder är dataexporten: Instagram mejlar dig en ZIP-fil med alla bilder du har lagt upp. [Så laddar du ner din Instagram-data](guideInstagramExport) visar varje steg.',
-            'Har du kvar originalbilderna i mobilen eller kameran, använd dem till stora utskrifter. De har oftast betydligt fler pixlar än kopiorna Instagram sparar.',
+            'Instagram har ingen knapp för att framkalla eller skriva ut, och hos de flesta fotolabb laddar du upp bilderna själv från mobilen eller datorn.',
+            'Gäller det några få bilder hittar du dem ofta redan i mobilens bildmapp som heter Instagram. Vill du ha alla dina bilder är dataexporten det säkra sättet: Instagram mejlar dig en ZIP-fil med allt du har lagt upp. [Så laddar du ner alla dina bilder från Instagram](guideInstagramExport) visar varje steg.',
+            'Har du kvar originalbilderna i mobilen eller kameran, använd dem till stora förstoringar. De har oftast betydligt fler pixlar än kopiorna Instagram sparar.',
           ],
         },
         {
-          title: 'Steg 2: Välj en storlek som passar pixlarna',
+          title: 'Steg 2: Välj en storlek som passar Instagrams format',
           paragraphs: [
-            'En utskrift blir skarp vid ungefär 300 pixlar per tum och godkänd vid ungefär 200. En Instagram-bild som är 1080 pixlar bred ger:',
+            'En kopia blir skarp vid ungefär 300 pixlar per tum och ser fortfarande bra ut vid ungefär 200. Instagram sparar bilder med högst 1080 pixlars bredd, och höjden beror på formatet du valde när du lade upp bilden:',
           ],
-          bullets: [
-            'ungefär 9 cm bredd vid 300 pixlar per tum: skarpt',
-            'ungefär 10 till 13 cm bredd: fortfarande bra för de flesta bilder',
-            'större än ungefär 14 cm: kan se mjukt ut, särskilt på nära håll',
-          ],
+          table: {
+            caption: 'Instagrams bildformat och hur stort de går att framkalla',
+            head: ['Format', 'Pixlar', 'Skarpt (300 ppi)', 'Bra (200 ppi)', 'Passar kopia'],
+            rows: [
+              ['Kvadrat 1:1', '1080 × 1080', '9 × 9 cm', '14 × 14 cm', '10 × 10 eller 13 × 13 cm'],
+              ['Stående 4:5', '1080 × 1350', '9 × 11 cm', '14 × 17 cm', '10 × 13 eller 13 × 18 cm, beskärs lite'],
+              ['Stående 3:4', '1080 × 1440', '9 × 12 cm', '14 × 18 cm', '10 × 13 cm, 9 × 12 cm'],
+              ['Liggande 1,91:1', '1080 × 566', '9 × 5 cm', '14 × 7 cm', '10 × 15 cm med vit kant eller beskärning'],
+            ],
+            note: 'Måtten är avrundade. 3:4 finns på Instagram sedan maj 2025. En kopia i 10 × 10 cm av en kvadratisk Instagram-bild får ungefär 274 pixlar per tum, och en i 13 × 13 cm ungefär 211.',
+          },
         },
         {
-          title: 'Steg 3: Välj lösa kopior eller en bok',
+          title: 'Steg 3: Jämför fotolabben',
           paragraphs: [
-            'Kvadratiska kopior i 10 × 10 cm passar Instagrams kvadratiska inlägg och de flesta ramar och album. Beställ dem från ett fotolabb, en fototjänst på nätet eller en fotoautomat i butik. Stående inlägg behöver beskäras, eller få en vit kant, för att passa de vanliga storlekarna.',
-            'För ett års inlägg, en resa eller ett barns första år håller en fotobok ordning på allt, med datum och bildtexter. Inbunden gör en bok av din export och ger dig en tryckfärdig PDF som du kan [trycka på vilket tryckeri som helst](guidePrint). Med en till fyra bilder per sida får varje bild en storlek där den blir skarp.',
+            'Alla labben nedan framkallar kvadratiska bilder som du laddar upp själv. Priserna gäller den minsta kvadratiska storleken och sjunker ofta när du beställer fler.',
+          ],
+          table: {
+            caption: 'Kvadratiska kopior hos svenska fotolabb, kontrollerat 18 november 2026',
+            head: ['Fotolabb', 'Kvadratiska storlekar', 'Pris', 'Frakt'],
+            rows: [
+              [
+                'Smartphoto',
+                '10 × 10, 11 × 11, 13 × 13 cm',
+                '10 × 10: 1,49 kr styck vid 10 till 49 bilder, 1,39 kr vid 50 till 99',
+                '49 till 59 kr',
+              ],
+              ['Önskefoto', '10 × 10, 13 × 13 cm', '10 × 10 från 1,59 kr styck', '65 kr'],
+              [
+                'OdenLab',
+                '10 × 10 upp till 30 × 30 cm',
+                '10 × 10: 4 kr styck från 2 bilder, 3,50 kr vid 100',
+                'Inte kontrollerat',
+              ],
+              ['ifolor', '10 × 10 cm', '99 kr för 24 bilder (ungefär 4 kr styck)', 'Inte kontrollerat'],
+              ['Pixum', '10 × 10 och 13 × 13 cm som retrobilder', 'Set om 25 bilder från 289 kr', '69 kr'],
+              ['CEWE', '12,7 × 12,7 cm', 'Set om 16 bilder från 159 kr', 'Tillkommer'],
+            ],
+            note: 'Priserna är från varje labbs egen webbplats den 18 november 2026, inklusive moms, och ändras ofta. Kampanjer är inte medräknade. Kolla hos labbet innan du beställer.',
+          },
+        },
+        {
+          title: 'Lösa kopior eller en bok?',
+          paragraphs: [
+            'Lösa kopior passar när du ska rama in några bilder, sätta upp dem på väggen eller fylla ett album. Kvadratiska kopior i 10 × 10 cm passar Instagrams kvadratiska inlägg utan beskärning.',
+            'För ett års inlägg, en resa eller ett barns första år håller en fotobok ordning på allt, med datum och bildtexter. Inbunden gör en bok av din Instagram-export och ger dig en tryckfärdig PDF för {price}, oavsett antal sidor, som du kan [trycka på ett tryckeri](guidePrint). Med en till fyra bilder per sida får varje bild en storlek där den blir skarp. Se [så gör du en fotobok av Instagram](guideInstagramBook).',
           ],
         },
       ],
       faq: [
         {
-          q: 'Hur stor kan jag skriva ut en Instagram-bild?',
-          a: 'Instagram sparar bilder i upp till 1080 pixlars bredd. Det blir skarpt i ungefär 9 till 10 cm och ser bra ut upp till ungefär 13 cm.',
+          q: 'Vilket format ska jag välja när jag framkallar Instagram-bilder?',
+          a: 'Kvadratiska inlägg passar 10 × 10 cm eller 13 × 13 cm. Stående inlägg (4:5 eller 3:4) passar 10 × 13 cm bäst. Liggande inlägg behöver en vit kant eller beskärning för att passa 10 × 15 cm.',
         },
         {
-          q: 'Kan jag skriva ut bilder från någon annans Instagram?',
+          q: 'Hur stort kan jag framkalla en Instagram-bild?',
+          a: 'Instagram sparar bilder i upp till 1080 pixlars bredd. Det blir skarpt i ungefär 9 till 10 cm bredd och ser bra ut upp till ungefär 13 cm. Större än så kan bilden se mjuk ut på nära håll.',
+        },
+        {
+          q: 'Vad kostar det att framkalla bilder från Instagram?',
+          a: 'Kvadratiska kopior i 10 × 10 cm kostar från ungefär 1,40 till 4 kr styck hos de svenska fotolabb vi kollade den 18 november 2026, plus frakt på 49 till 69 kr.',
+        },
+        {
+          q: 'Kan fotolabbet hämta bilderna direkt från Instagram?',
+          a: 'Ofta inte. Hos de flesta labb vi kollade laddar du upp bilderna från mobilen eller datorn. Ladda ner dem från Instagram först.',
+        },
+        {
+          q: 'Kan jag framkalla bilder från någon annans Instagram?',
           a: 'Bara med deras tillåtelse, och de behöver skicka bilderna till dig. Dataexporten fungerar bara för ditt eget konto.',
         },
         {
-          q: 'Skriver Inbunden ut lösa bilder?',
+          q: 'Framkallar Inbunden lösa bilder?',
           a: 'Nej. Inbunden gör fotoböcker som tryckfärdig PDF. Du kan trycka PDF:en på vilket tryckeri som helst.',
         },
       ],
@@ -463,7 +715,7 @@ export const guides: Messages['guides'] = {
           title: 'Steg 4: Gör det till en tradition',
           paragraphs: [
             'Behåll samma format varje år, kvadratiskt 21 × 21 cm eller stående 21 × 28 cm, så att böckerna ser bra ut tillsammans i bokhyllan. Inbunden sparar dina bilder i 3 månader, och varje ny bok ger 3 månader till, så du kan göra en bok till varje familjemedlem, eller ett extra exemplar, utan att importera igen.',
-            'När boken är klar [trycker du PDF:en](guidePrint) var du vill. Många familjer ger årsboken som [julklapp](guideGift) till mor- och farföräldrar.',
+            'När boken är klar [trycker du PDF:en](guidePrint) var du vill. Många familjer ger årsboken som [julklapp](guideChristmas) till mormor och farmor.',
           ],
         },
       ],
@@ -486,12 +738,12 @@ export const guides: Messages['guides'] = {
       title: 'En fotobok från Instagram i present',
       description:
         'Gör en fotobok av ditt Instagram i present till mor- och farföräldrar, en partner eller en vän: idéer, hur lång tid det tar och hur du hinner i tid.',
-      lead: 'En fotobok av ditt Instagram är en enkel och personlig present: bilderna är redan valda och daterade. Räkna med några dagar totalt. Instagram behöver några timmar till en dag eller två för exporten, själva boken tar under en timme och tryckningen beror på tryckeriet.',
+      lead: 'En fotobok av ditt Instagram är en enkel och personlig present: bilderna är redan valda och daterade. Räkna med några dagar totalt. Instagram behöver några timmar till en dag eller två för exporten, själva boken tar under en timme och tryckningen beror på tryckeriet. PDF:en från Inbunden kostar {price} oavsett antal sidor.',
       sections: [
         {
           title: 'Idéer som fungerar bra',
           bullets: [
-            'Familjens år till mor- och farföräldrar, med datum under bilderna.',
+            'Familjens år till mormor och morfar eller farmor och farfar, med datum under bilderna.',
             'Ert år tillsammans till en partner, med en textsida för varje årstid.',
             'Ett barns första år, månad för månad.',
             'En resa eller en sommar, som en tunn bok med stora bilder.',
@@ -544,7 +796,7 @@ export const guides: Messages['guides'] = {
       ],
     },
     guideSaveInstagram: {
-      title: 'Så sparar du dina Instagram-bilder innan du raderar kontot',
+      title: 'Radera Instagram? Spara dina bilder först',
       description:
         'Ladda ner en kopia av dina Instagram-bilder, bildtexter och datum innan du raderar eller inaktiverar kontot, och vad du kan göra med filerna sedan.',
       lead: 'Innan du raderar Instagram laddar du ner din data under Kontocenter → Din information och dina behörigheter → Exportera din information. Välj hela perioden, JSON och högsta mediekvalitet, och vänta på mejlet med nedladdningslänken. Spara ZIP-filen på ett säkert ställe. När kontot är raderat kan Instagram inte skicka en ny kopia.',
@@ -589,7 +841,7 @@ export const guides: Messages['guides'] = {
         {
           title: 'Gör en bok av arkivet',
           paragraphs: [
-            'En ZIP-fil på en hårddisk glöms lätt bort. Vill du se bilderna igen kan du ladda upp exporten till Inbunden, välja de år du vill ha och ladda ner en tryckfärdig PDF för {price}. Du kan göra boken långt efter att kontot är borta, så länge du har ZIP-filen. Se [så gör du en fotobok av ditt Instagram](guideInstagramBook).',
+            'En ZIP-fil på en hårddisk glöms lätt bort. Vill du se bilderna igen kan du ladda upp exporten till Inbunden, välja de år du vill ha och ladda ner en tryckfärdig PDF för {price}. Du kan göra boken långt efter att kontot är borta, så länge du har ZIP-filen. Se [så gör du en fotobok av ditt Instagram](guideInstagramBook), eller [Instagram till PDF](guideInstagramPdf) om vad filen innehåller.',
           ],
         },
       ],
@@ -627,17 +879,23 @@ export const guides: Messages['guides'] = {
             },
             {
               title: 'Första halvan av december: beställ tryckningen',
-              text: 'Fotobokstjänster på nätet har egna sista beställningsdagar före jul, ofta i mitten av december, och de har mycket att göra. Ett tryckeri i närheten kan ofta trycka på några dagar. Kolla sista dagen innan du börjar, inte efteråt.',
+              text: 'Fotobokstjänster på nätet har egna sista beställningsdagar före jul, ofta i mitten av december, och de har mycket att göra. Ett tryckeri i närheten kan ofta trycka på några dagar. Kolla sista dagen innan du börjar, inte efteråt. PostNords sista inlämningsdag före jul 2026 är den 21 eller 22 december för paket inom Sverige, beroende på tjänst, och den 18 december för 1:a-klassbrev. Kolla PostNords egen lista innan du räknar med ett datum.',
             },
           ],
         },
         {
           title: 'Idéer till boken',
           bullets: [
-            'Familjens år till mor- och farföräldrar, med datum och bildtexter under bilderna.',
+            'En personlig julklapp till mormor eller farmor: familjens år, med datum och bildtexter under bilderna.',
             'Ert år tillsammans till en partner, med en textsida för varje årstid.',
             'Ett barns år, månad för månad, till resten av släkten.',
             'Årets bästa resa, som en tunn bok med stora bilder.',
+          ],
+        },
+        {
+          title: 'Julklappsrim till fotoboken',
+          paragraphs: [
+            'En fotobok behöver inte många ord. Två rim som får plats på etiketten: ”Tolv månader, hundra bilder, ett år. Bläddra och minns hur fort tiden går.” Eller: ”Ingen skärm och ingen laddare här. Bara bilder på dem du har kär.”',
           ],
         },
         {
@@ -669,74 +927,104 @@ export const guides: Messages['guides'] = {
       ],
     },
     guideCompare: {
-      title: 'Fotobokstjänster för Instagram-bilder jämförda',
+      title: 'Fotobok från Instagram: 12 tjänster jämförda 2026',
       description:
-        'Inbunden, MySocialBook, Chatbooks, ifolor, CEWE, Smartphoto och Fotoklok jämförda för fotobok från Instagram: import, lägsta pris och vad du får.',
-      lead: 'Få fotobokstjänster kan fortfarande hämta bilder direkt från Instagram. Sedan Meta stängde Instagram Basic Display API får du oftast ladda upp bilderna själv. MySocialBook ansluter till kreatörs- och företagskonton. Inbunden läser Instagrams egen dataexport från alla konton och ger dig en tryckfärdig PDF, medan ifolor, CEWE, Smartphoto och Fotoklok trycker en bok som du gör i deras redigerare.',
+        'Tolv fotobokstjänster jämförda för bilder från Instagram: hur bilderna kommer in, billigaste boken och vad du får. Kontrollerat 18 november 2026.',
+      lead: 'Fotobokstjänster får in Instagram-bilder på fyra olika sätt sedan Meta stängde Instagram Basic Display API i december 2024. MySocialBook ansluter till kreatörs- och företagskonton. LikeBound och PixxiBook skriver att de läser en offentlig profil utifrån användarnamnet. Squared.one och Inkifi skriver att du ansluter ditt Instagram-konto. De flesta andra, som Chatbooks, Once Upon och CEWE, låter dig ladda upp bilderna själv. Inbunden läser Instagrams egen dataexport från alla konton, även privata, och ger dig en tryckfärdig PDF.',
       sections: [
         {
           title: 'Två sorters tjänster',
           paragraphs: [
-            'De flesta fotobokstjänster säljer en tryckt bok. Du laddar upp bilder, placerar dem i deras redigerare och de trycker och skickar boken. Det passar om du vill ha en färdig bok hemskickad och gärna placerar bilderna själv.',
-            'Inbunden utgår i stället från dina Instagram-inlägg. Tjänsten läser exporten du får från Instagram, gör layouten i datumordning med dina bildtexter och säljer resultatet som en tryckfärdig PDF. Du bestämmer själv var den ska tryckas. Tryckta böcker från Inbunden kommer snart.',
+            'De flesta fotobokstjänster säljer en tryckt bok. Du får in bilderna, placerar dem i deras redigerare och de trycker och skickar boken. Det passar om du vill ha en färdig bok hemskickad.',
+            'Inbunden utgår i stället från dina Instagram-inlägg. Tjänsten läser exporten du får från Instagram, gör layouten i datumordning med dina bildtexter och säljer resultatet som en tryckfärdig PDF för {price}. Du bestämmer själv var den ska tryckas. Tryckta böcker från Inbunden kommer snart.',
           ],
         },
         {
           title: 'Snabb översikt',
           table: {
-            caption: 'Fotobokstjänster för Instagram-bilder, kontrollerat 5 oktober 2026',
+            caption: 'Fotobokstjänster för Instagram-bilder, kontrollerat 18 november 2026',
             head: ['Tjänst', 'Så kommer Instagram-bilderna in', 'Billigaste boken', 'Vad du får'],
             rows: [
               [
                 'Inbunden',
                 'Ladda upp Instagrams dataexport (alla konton, även privata)',
                 '{price} för PDF:en, oavsett antal sidor',
-                'Tryckfärdig PDF med layout från dina inlägg',
+                'Tryckfärdig PDF med layout från dina inlägg, med bildtexter',
               ],
               [
                 'MySocialBook',
-                'Ansluter till Instagram (bara kreatörs- och företagskonton)',
-                'Från 33 dollar, häftad med 25 sidor',
-                'Tryckt bok, PDF som tillval',
+                'Ansluter till Instagram. Bara kreatörs- och företagskonton',
+                'Anger från 12 dollar. Böckerna har 25 till 500 sidor',
+                'Tryckt bok, mjuk eller hård pärm',
+              ],
+              [
+                'LikeBound',
+                'Skriver att de läser en offentlig profil utifrån användarnamnet, utan inloggning. Ett privat konto måste göras offentligt en stund',
+                'Från 319 kr, inbunden 28 × 21,5 cm',
+                'Tryckt bok, trycks i USA, fri frakt',
+              ],
+              [
+                'PixxiBook',
+                'Skriver att du anger adressen till ditt Instagram. Bara offentligt innehåll',
+                'Från 32,50 euro för en inbunden bok med 50 sidor',
+                'Tryckt bok',
+              ],
+              [
+                'Squared.one',
+                'Skriver att du ansluter ditt Instagram-konto. Kontotyp anges inte',
+                'Häftad från 203 kr, minst 20 sidor',
+                'Tryckt bok',
+              ],
+              [
+                'Inkifi',
+                'Skriver att de ansluter direkt till ditt Instagram-konto. Kontotyp anges inte',
+                'Häftad från 18,49 pund, 24 till 200 sidor',
+                'Tryckt bok',
               ],
               [
                 'Chatbooks',
-                'Ingen Instagram-import längre. Kamerarullen eller Google Foto',
-                'Inte kontrollerat',
+                'Ingen Instagram-import sedan 2024. Ladda upp från mobilen',
+                '26 dollar för en häftad bok på 15 × 15 cm med 20 till 60 sidor',
                 'Tryckt bok, skickas till Sverige',
               ],
               [
+                'Once Upon',
+                'Ladda upp från mobil, dator eller Google Foto',
+                '210 kr för en häftad bok på 20 × 20 cm med 20 sidor',
+                'Tryckt bok',
+              ],
+              [
                 'ifolor',
-                'Ladda upp från mobil eller dator, eller via deras app',
-                'Från 99 kr, häftad 13 × 13 cm med 20 sidor',
-                'Tryckt bok, e-bok (ePub) som tillval',
+                'Ladda upp från mobil eller dator',
+                'Från 99 kr för en presentbok på 13 × 13 cm',
+                'Tryckt bok, e-bok (ePub) som tillval. Skriver att de inte har PDF',
               ],
               [
                 'CEWE',
-                'Ladda upp, app eller program; Google Foto stöds',
-                'Från 99 kr, kompakt bok på ungefär 15 × 15 cm',
+                'Ladda upp. Tipsar om Instagram-mappen i mobilen',
+                'Från 99 kr för en bok på 15 × 15 cm med 26 sidor',
                 'Tryckt bok',
               ],
               [
                 'Smartphoto',
-                'Ladda upp från mobil eller dator',
+                'Ladda upp från mobil, dator, Google Foto eller Facebook',
                 'Från 109 kr (Mini)',
-                'Tryckt bok, tryckt i Belgien',
+                'Tryckt bok, trycks i Belgien',
               ],
               [
                 'Fotoklok',
-                'Ladda upp, app eller program',
-                'Från 199 kr, häftad',
-                'Tryckt bok, tryckt i Sverige; trycker även din egen PDF',
+                'Ladda upp',
+                '199 kr för en häftad bok på 15 × 20 cm med 28 sidor',
+                'Tryckt bok, trycks i Sverige. Trycker även din egen PDF',
               ],
             ],
-            note: 'Priserna är ordinarie lägsta priser på varje tjänsts svenska eller internationella webbplats den 5 oktober 2026, utan kampanjkoder, och ändras ofta. Kolla hos tjänsten innan du beställer.',
+            note: 'Priserna är ordinarie lägsta priser på varje tjänsts egen webbplats den 18 november 2026, utan kampanjkoder och utan frakt. De ändras ofta, så kolla hos tjänsten innan du beställer. ”Skriver” betyder att vi har läst uppgiften på tjänstens webbplats men inte testat den med ett konto.',
           },
         },
         {
           title: 'Så har vi jämfört',
           paragraphs: [
-            'Vi gör Inbunden, så läs det här som en jämförelse skriven av en av tjänsterna i den. Den 5 oktober 2026 kollade vi tre saker på varje tjänsts egen webbplats: hur Instagram-bilderna kommer in, ordinarie lägsta pris för en bok utan kampanjkoder och vad du får. Tjänsterna säljer olika format och sidantal, så de lägsta priserna är startpunkter och inte en jämförelse av likvärdiga böcker.',
+            'Vi gör Inbunden, så läs det här som en jämförelse skriven av en av tjänsterna i den. Den 18 november 2026 läste vi tre saker på varje tjänsts egen webbplats: hur Instagram-bilderna kommer in, ordinarie lägsta pris för en bok utan kampanjkoder och vad du får. Vi har inte beställt böcker eller testat importen med riktiga konton. Tjänsterna säljer olika format och sidantal, så de lägsta priserna är startpunkter och inte en jämförelse av likvärdiga böcker.',
             'Har vi fel eller är något inaktuellt? Mejla hello@inbunden.com så rättar vi det.',
           ],
         },
@@ -744,7 +1032,7 @@ export const guides: Messages['guides'] = {
           title: 'När Inbunden passar dig',
           bullets: [
             'Dina bilder finns på Instagram och du vill ha dem i datumordning, med bildtexter, utan att placera varje bild för hand.',
-            'Ditt konto är privat eller personligt, så direktanslutningar till Instagram fungerar inte.',
+            'Ditt konto är privat eller personligt, och du vill inte göra det offentligt eller byta kontotyp för att få en bok.',
             'Du vill ha en fil som är din och som du kan trycka var som helst, fler gånger.',
             'Du har många bilder. PDF:en kostar lika mycket med 30 sidor som med 300.',
           ],
@@ -753,29 +1041,237 @@ export const guides: Messages['guides'] = {
           title: 'När en annan tjänst passar bättre',
           bullets: [
             'Du vill få en tryckt bok hemskickad och slippa tryckeriet. Inbunden trycker inte böcker än.',
+            'Din profil är offentlig och du vill ha den snabbaste vägen till en tryckt bok: tjänsterna som läser en offentlig profil behöver ingen export.',
             'Dina bästa bilder finns i mobilen eller kameran, inte på Instagram. Originalfiler blir skarpare i tryck än Instagrams kopior.',
             'Du vill ha en mycket liten bok eller ett speciellt format, som en presentbok på 13 × 13 cm.',
+            'Du vill ha lösa kopior, inte en bok. Se [framkalla bilder från Instagram](guidePrintPhotos).',
+          ],
+        },
+        {
+          title: 'Finns det ett ”bäst i test” för fotobok från Instagram?',
+          paragraphs: [
+            'Inte som vi har hittat. De svenska tester av fotoböcker som vi har läst jämför tryck, papper och redigerare hos de stora tjänsterna, inte hur du får in bilder från Instagram. Den här sidan är ingen oberoende test: den är skriven av oss som gör Inbunden och visar vad varje tjänst själv uppger. Vill du veta mer om bakgrunden, se [varför importen från Instagram slutade fungera](guideImportStopped).',
           ],
         },
         {
           title: 'Trycka en PDF från Inbunden',
           paragraphs: [
-            'PDF:en fungerar på alla tryckerier och tjänster på nätet som tar emot PDF-filer. Fotoklok i Sverige trycker böcker från din egen PDF (minst 3 exemplar när detta skrivs). ifolor skriver att de inte kan ta emot PDF-filer i sina beställningar. [Utskriftsguiden](guidePrint) går igenom vad du ska be om.',
+            'PDF:en fungerar på alla tryckerier och tjänster på nätet som tar emot PDF-filer. [Guiden om att trycka](guidePrint) nämner tryckerier vid namn och går igenom vad du ska be om.',
           ],
         },
       ],
       faq: [
         {
           q: 'Vilka fotobokstjänster kan hämta bilder direkt från Instagram?',
-          a: 'Av tjänsterna vi kollade den 5 oktober 2026 är det bara MySocialBook som ansluter till Instagram, och bara för kreatörs- och företagskonton. Chatbooks slutade när Meta stängde Instagram Basic Display API. Inbunden använder Instagrams dataexport, som fungerar för alla konton.',
+          a: 'Den 18 november 2026 ansluter MySocialBook till kreatörs- och företagskonton. LikeBound och PixxiBook skriver att de läser offentliga profiler utifrån användarnamnet. Squared.one och Inkifi skriver att du ansluter ditt Instagram-konto, utan att ange vilka kontotyper som fungerar. Chatbooks slutade 2024. Inbunden använder Instagrams dataexport, som fungerar för alla konton.',
+        },
+        {
+          q: 'Vilken fotobok från Instagram fungerar med ett privat konto?',
+          a: 'Inbunden gör det, eftersom du laddar ner din egen data från Instagram och laddar upp den. Tjänster som läser en offentlig profil ber dig göra kontot offentligt en stund, och tjänster som ansluter via Instagrams API kräver ett kreatörs- eller företagskonto.',
         },
         {
           q: 'Vad är billigaste sättet att göra en fotobok av Instagram?',
-          a: 'De billigaste tryckta böckerna börjar på ungefär 99 kr för en liten häftad bok. PDF:en från Inbunden kostar {price} oavsett antal sidor, och tryckningen betalar du till det tryckeri du väljer.',
+          a: 'De billigaste tryckta böckerna börjar på ungefär 99 kr för en liten bok. PDF:en från Inbunden kostar {price} oavsett antal sidor, och tryckningen betalar du till det tryckeri du väljer.',
         },
         {
           q: 'Kan jag få min fotobok som PDF?',
-          a: 'Inbunden säljer boken som PDF. MySocialBook har PDF som tillval. ifolor har en e-bok i ePub-format. Hos de andra tjänsterna vi kollade hittade vi inget PDF-alternativ.',
+          a: 'Inbunden säljer boken som PDF. ifolor har en e-bok i ePub-format och skriver att de inte har PDF. På de andra tjänsternas boksidor hittade vi inget PDF-alternativ.',
+        },
+      ],
+    },
+    guideImportStopped: {
+      title: 'Därför slutade importen från Instagram fungera',
+      description:
+        'Meta stängde Instagram Basic Display API den 4 december 2024, så fotoboksappar kan inte längre läsa personliga konton. Det här fungerar fortfarande 2026.',
+      lead: 'Fotoboksappar förlorade sin import från Instagram den 4 december 2024, när Meta stängde Instagram Basic Display API. Sedan dess låter Instagram bara utomstående appar läsa kreatörs- och företagskonton. Ett personligt konto har fortfarande tre vägar till en bok: ladda ner din egen data från Instagram, skicka inläggen till Google Foto eller använda en tjänst som läser offentliga profiler.',
+      sections: [
+        {
+          title: 'Vad som hände',
+          paragraphs: [
+            'Fram till 2024 kunde en fotoboksapp be dig logga in på Instagram och sedan hämta dina bilder via Instagram Basic Display API. Den 4 september 2024 meddelade Meta att det skulle stängas, och den 4 december 2024 stängdes det. Meta erbjöd ingen ersättning för personliga konton.',
+            'Kvar finns Instagrams API för professionella konton. Enligt Metas dokumentation måste de som använder en app som bygger på det ha ett professionellt Instagram-konto, alltså ett kreatörs- eller företagskonto.',
+            'Chatbooks, som hade hämtat bilder från Instagram, skrev till sina kunder i oktober 2024 att de inte längre kunde hämta bilder, bildtexter och datum från Instagram. Nu utgår de från uppladdade bilder.',
+          ],
+        },
+        {
+          title: 'Det här fungerar 2026',
+          table: {
+            caption: 'Sätt att få in Instagram-bilder i en fotobok, kontrollerat 18 november 2026',
+            head: ['Väg', 'Fungerar för', 'Bildtexter och datum', 'Bra att veta'],
+            rows: [
+              [
+                'Din egen dataexport',
+                'Alla konton, även privata',
+                'Ja, båda',
+                'Instagram behöver några timmar till ett par dagar för att ta fram filen. Inbunden läser den som den är',
+              ],
+              [
+                'Överföring till Google Foto',
+                'Alla konton, även privata',
+                'Inga bildtexter. Datumet kan bli dagen för överföringen',
+                'Går fortare än exporten, men inläggen kommer fram som vanliga bilder',
+              ],
+              [
+                'Anslut ett professionellt konto',
+                'Kreatörs- och företagskonton',
+                'Beror på tjänsten',
+                'Så fungerar MySocialBook. Byter du från ett personligt konto kan det inte längre vara privat',
+              ],
+              [
+                'Offentlig profil via användarnamn',
+                'Offentliga konton',
+                'Beror på tjänsten',
+                'LikeBound, PixxiBook och BlookUp skriver att de fungerar så. Ett privat konto måste göras offentligt först',
+              ],
+              [
+                'Ladda upp bilderna själv',
+                'Alla',
+                'Nej',
+                'Fungerar hos alla fotobokstjänster. Du placerar och sorterar bilderna för hand',
+              ],
+            ],
+            note: 'Vi läste varje tjänsts egen webbplats den 18 november 2026 och har inte testat importen med riktiga konton.',
+          },
+        },
+        {
+          title: 'Väg 1: Din egen dataexport',
+          paragraphs: [
+            'Alla Instagram-konton kan ladda ner en kopia av sina egna inlägg. Det är din rätt till din egen data och ingen appkoppling, så API-ändringen påverkade den inte. Du begär exporten i Kontocenter, Instagram mejlar en ZIP-fil och filen innehåller varje bild med bildtext och datum. [Så laddar du ner alla dina bilder från Instagram](guideInstagramExport) visar varje steg.',
+            'Inbunden är byggt kring den filen. Du laddar upp ZIP-filen, bockar för inläggen du vill ha och får en tryckfärdig PDF för {price}, i datumordning och med bildtexter om du vill. Se [så gör du en fotobok av Instagram](guideInstagramBook).',
+          ],
+        },
+        {
+          title: 'Väg 2: Överföring till Google Foto',
+          paragraphs: [
+            'Instagram kan kopiera dina inlägg direkt till Google Foto. Det går fort och fungerar för privata konton, men bildtexterna följer inte med och bilderna får ofta datumet för överföringen. [Guiden om Google Foto](guideGooglePhotos) förklarar hur.',
+          ],
+        },
+        {
+          title: 'Väg 3: Byt till ett professionellt konto',
+          paragraphs: [
+            'Du kan byta ett personligt konto till kreatörs- eller företagskonto i Instagrams inställningar, och byta tillbaka senare. Ett professionellt konto kan inte vara privat, så dina inlägg är offentliga så länge bytet gäller. Är kontot privat av en anledning är dataexporten den bättre vägen.',
+          ],
+          bullets: [
+            {
+              text: 'Inbunden kan också ansluta direkt till ett kreatörs- eller företagskonto. Du loggar in på Instagrams egen sida.',
+              when: 'connect',
+            },
+          ],
+        },
+        {
+          title: 'Väg 4: Tjänster som läser offentliga profiler',
+          paragraphs: [
+            'Vissa tjänster ber bara om ditt användarnamn och läser det som syns offentligt på profilen. Det kräver ingen inloggning, men fungerar inte för privata konton om du inte gör dem offentliga en stund. [Jämförelsen](guideCompare) visar vilka tjänster som skriver att de fungerar så och vad deras böcker kostar.',
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: 'Varför kan jag inte ansluta mitt Instagram till en fotoboksapp längre?',
+          a: 'För att Meta stängde Instagram Basic Display API den 4 december 2024. Appar kan nu bara läsa kreatörs- och företagskonton via Instagrams API, inte personliga konton.',
+        },
+        {
+          q: 'Går det inte att göra en fotobok av Instagram längre?',
+          a: 'Jo. Du kan ladda ner din egen data från Instagram och ladda upp den till en tjänst som läser den, till exempel Inbunden. Det fungerar för alla konton, även privata.',
+        },
+        {
+          q: 'Måste jag göra kontot offentligt eller byta till kreatörskonto?',
+          a: 'Inte om du använder dataexporten. Anslutning via Instagrams API kräver ett kreatörs- eller företagskonto, och tjänster som läser profilen via användarnamn kräver att den är offentlig.',
+        },
+        {
+          q: 'Har Chatbooks slutat med Instagram?',
+          a: 'Ja. Chatbooks skrev i oktober 2024 att de inte längre kunde hämta bilder från Instagram efter att Meta stängt API:et. Nu utgår de från uppladdade bilder.',
+        },
+      ],
+    },
+    guideInstagramPdf: {
+      title: 'Instagram till PDF: spara dina inlägg i en fil',
+      description:
+        'Fyra sätt att göra en PDF av Instagram-inlägg: skriv ut ett inlägg från webbläsaren, skriv ut exporten, använd ett tillägg eller få en färdig bok som PDF.',
+      lead: 'Instagram har ingen knapp för att spara som PDF. Gäller det ett enda inlägg öppnar du det i en webbläsare och skriver ut det till PDF. Gäller det allt du har lagt upp laddar du ner din Instagram-data och gör en PDF av den. Inbunden gör det sista steget åt dig: tjänsten läser exporten och ger dig en PDF, upplagd som en bok i datumordning med bildtexter och datum, för {price}.',
+      sections: [
+        {
+          title: 'Fyra sätt att få en PDF',
+          table: {
+            caption: 'Sätt att göra en PDF av Instagram-inlägg',
+            head: ['Metod', 'Passar för', 'Vad du får'],
+            rows: [
+              [
+                'Skriv ut ett inlägg från webbläsaren',
+                'Ett enstaka inlägg',
+                'Öppna inlägget på instagram.com, välj Skriv ut och sedan Spara som PDF. Du får sidan som den ser ut på skärmen',
+              ],
+              [
+                'Skriv ut din dataexport',
+                'En enkel förteckning över allt',
+                'Begär exporten i HTML-format, öppna sidan med inlägg i en webbläsare och skriv ut den till PDF. Lång, oformaterad och med små bilder',
+              ],
+              [
+                'Ett webbläsartillägg',
+                'Några inlägg med gilla-markeringar och kommentarer',
+                'Vissa tillägg sparar inlägg eller ett flöde som PDF-sidor. De behöver åtkomst till ditt inloggade Instagram, så läs vad de ber om',
+              ],
+              [
+                'En bok som PDF från Inbunden',
+                'Ett år, en resa eller hela kontot, som du vill spara eller trycka',
+                'En PDF med omslag, en till fyra bilder per sida, bildtexter och datum, i 21 × 21 cm eller 21 × 28 cm',
+              ],
+            ],
+          },
+        },
+        {
+          title: 'Så gör du boken som PDF',
+          steps: [
+            {
+              title: 'Ladda ner din Instagram-data',
+              text: 'Exportera dina inlägg som JSON med högsta mediekvalitet i Kontocenter. Instagram mejlar en ZIP-fil inom några timmar till ett par dagar. Se [så laddar du ner alla dina bilder från Instagram](guideInstagramExport).',
+            },
+            {
+              title: 'Ladda upp ZIP-filen och välj inläggen',
+              text: 'Inbunden visar dina inlägg per månad och år. Bocka för hela perioder eller enstaka bilder, upp till 999 bilder i en PDF.',
+            },
+            {
+              title: 'Kolla varje sida',
+              text: 'Sidorna läggs ut åt dig i datumordning. Byt layout, flytta bilder, lägg till textsidor och slå av eller på bildtexter och datum.',
+            },
+            {
+              title: 'Ladda ner PDF:en',
+              text: 'Betala {price} en gång och ladda ner filen. Du kan ladda ner den igen senare och dela en länk till den.',
+            },
+          ],
+        },
+        {
+          title: 'Vad PDF:en innehåller',
+          bullets: [
+            'En sida per boksida, med omslaget först.',
+            'Dina bilder som originalfilerna från exporten, utan omkomprimering.',
+            'Bildtext och datum under varje bild, om du vill. Videor, kommentarer och antal gilla-markeringar följer inte med.',
+            'Tryckfärdiga sidor med 4 mm utfall och trimbox, så samma fil fungerar på skärmen och hos ett tryckeri. Se [trycka fotobok från PDF](guidePrint).',
+          ],
+        },
+        {
+          title: 'En PDF som minne innan du raderar Instagram',
+          paragraphs: [
+            'Ska du lämna Instagram är en PDF lättare att öppna om tio år än en ZIP-fil med lösa filer. Spara ZIP-filen också, eftersom den är det fullständiga originalet. [Spara dina Instagram-bilder innan du raderar kontot](guideSaveInstagram) går igenom i vilken ordning du gör sakerna.',
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: 'Hur gör jag en PDF av mina Instagram-inlägg?',
+          a: 'För ett inlägg öppnar du det i en webbläsare och skriver ut till PDF. För många inlägg laddar du ner din Instagram-data och laddar upp ZIP-filen till Inbunden, som lägger ut inläggen som en PDF med bildtexter och datum.',
+        },
+        {
+          q: 'Kan jag få hela mitt Instagram-konto som en PDF?',
+          a: 'Ja, upp till 999 bilder per PDF med Inbunden. Har du fler gör du en PDF per år eller period. Varje PDF kostar {price}.',
+        },
+        {
+          q: 'Följer bildtexter och kommentarer med?',
+          a: 'Bildtexter och datum gör det, om du slår på dem. Kommentarer och antal gilla-markeringar gör det inte, eftersom boken görs av dina egna inlägg i dataexporten.',
+        },
+        {
+          q: 'Behöver jag lämna ut mitt Instagram-lösenord?',
+          a: 'Nej. Du laddar själv ner din data från Instagram och laddar upp filen. Inbunden loggar aldrig in på ditt konto.',
         },
       ],
     },

@@ -52,6 +52,10 @@ export const landing: Messages['landing'] = {
       city: 'Nattbussen hem',
     },
   },
+  captions: {
+    title: 'En fotobok med text under bilderna',
+    text: 'Det du skrev under varje inlägg är en del av minnet. Inbunden kan trycka bildtexten och datumet under varje bild, direkt från din Instagram-export. Slå av eller på dem för hela boken och jämför i förhandsvisningen. Se [så gör du en fotobok av Instagram med bildtexter](guideInstagramBook).',
+  },
   pricing: {
     title: 'Priser',
     intro: 'Ett pris för PDF:en, oavsett hur många bilder och sidor boken har.',

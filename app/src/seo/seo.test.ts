@@ -223,7 +223,7 @@ describe('public copy', () => {
       else if (Array.isArray(v)) v.forEach(walk);
       else if (v && typeof v === 'object') Object.values(v).forEach(walk);
     };
-    walk([t.landing, t.about, t.guides, t.seo, t.legal]);
+    walk([t.landing, t.pricing, t.about, t.guides, t.seo, t.legal]);
     return out;
   };
 

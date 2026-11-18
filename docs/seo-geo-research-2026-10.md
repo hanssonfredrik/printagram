@@ -139,6 +139,33 @@ Judged by who ranks today, the winnable queries within 3 to 6 months are the Swe
 
 The following is already implemented in the working tree on 30 October 2026 and is not in the backlogs below. A pricing page at `/pricing` and `/sv/priser` with its own FAQ and Product offer markup. A Google Photos guide at `/guides/google-photos-photo-book` and `/sv/guider/fotobok-fran-google-foto`, making 11 guides and 34 URLs. Per-guide share images (title cards) replacing the generic home page screenshot in og:image and Article image. 301 redirects from trailing-slash URLs (`trailingSlash: "never"`) and from `/index` to the canonical URLs, which replaces the canonical hint with a redirect and removes those duplicates from the crawl frontier. Every guide linked from the home page in both languages, which addresses the clearest internal-linking weakness the audit found. A distinct title on the 404 page. GA4 `view_item`, `begin_checkout` and `purchase` events, consent-gated. The i18n per-language bundle split was judged not worth it: the index bundle is 481 KB, 151 KB gzipped, and the prerendered HTML carries the full text regardless of the bundle.
 
+## Status on 18 November 2026
+
+Search Console, last 3 months: 7 clicks and 662 impressions (5 and 266 on 30 October), average position 32.3. 22 of 34 URLs are indexed and 12 are "Discovered, currently not indexed", which means Google has never fetched them: `/sv`, `/guides`, both versions of the main Instagram guide, the English download-data, prints and yearly guides, the Swedish yearly and Google Photos guides, `/sv/om`, `/sv/integritet` and `/sv/villkor`. Google reports no external links at all. That is the main limit on every position below.
+
+The largest demand is "framkalla bilder från instagram" (about 120 impressions, position 70 to 80), which Google matched to the comparison and download-data guides because the prints guide never said "framkalla". The English Google Photos guide is the most shown page (169 impressions, position 31.6) for searches about Google's own photo books. The Swedish print-your-PDF guide is still the only page that earns clicks (position 6.5).
+
+Done in the working tree on 18 November, from Backlog A:
+
+| Item | State |
+| --- | --- |
+| 1 Main guide | Rebuilt in both languages with a worked example, captions in the title, price, troubleshooting, 7 FAQs, the export drawings and HowTo markup. |
+| 2 Print guide | Names Fotoklok, Crimson and Solentro (SV) and Blurb, Lulu and PrestoPhoto (EN) with what their sites state. Sections on fitting the size, cities and printing a booklet at home. No printer publishes a single-copy price for an own PDF, so the guide says so. |
+| 3 Prints guide | Now the "framkalla" page: format and pixel table, lab price table, 6 FAQs. Linked with that anchor text from the comparison and download-data guides. |
+| 4 Download-data guide | Shorter title, FAQ in typed wording. The step drawings now render in every guide that uses the export steps. |
+| 5 Comparison | Twelve services, checked 18 November. "Bäst i test" is answered honestly in a section instead of being put in the title, because the page is not an independent test. |
+| 6 and 7 New pages | `/guides/instagram-import-stopped-working` and `/guides/instagram-to-pdf` with Swedish twins, making 13 guides and 38 URLs. Landing page section on captions. |
+| 9 Brand sentence | Added where it was missing in the download-data and gift guides. Body links between the English and Swedish versions are not done. |
+| 10 Christmas | PostNord's 2026 last posting days, mormor and farmor wording, a short rhyme section. |
+| 12 Pricing FAQ | Two questions in searched wording, descriptive H1, Pricing in the footer. |
+| Also | Titles under 60 characters, new landing titles and descriptions, the Google Photos guide answers what Google's own books cost, `X-Robots-Tag: noindex` on the llms files. |
+
+Not done: item 8 (needs photos of a printed copy), item 11 (the build-time route check) and item 13 (occasion pages, which this report says to hold until the pages above have been crawled).
+
+Open: URLs with a trailing slash (`/about/`, `/sv/`) answer 200 on the live site although `trailingSlash: "never"` is deployed. The canonical tag covers it. Finding the cause needs a preview deploy.
+
+After the deploy: use Request indexing in Search Console for the never-crawled URLs and the new pages, about ten a day.
+
 ## Backlog A: code and content (Claude does these in the repo)
 
 Effort: S is under two hours, M is half a day to a day, L is two days or more. Each item names the evidence it rests on. Items 1 to 4 are the ones that change what Google sees when it recrawls; the rest are cheaper additions.

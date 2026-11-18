@@ -18,6 +18,10 @@ function SiteFooter({ page }: { page?: { key: PageKey; lang: Lang } | null }) {
       <div className="site-footer__inner">
         <span className="tiny muted">
           {t.common.brand} · {t.common.footer.tagline} ·{' '}
+          <PageLink page="pricing" className="site-footer__link">
+            {t.common.nav.pricing}
+          </PageLink>{' '}
+          ·{' '}
           <PageLink page="guides" className="site-footer__link">
             {t.common.footer.guides}
           </PageLink>{' '}

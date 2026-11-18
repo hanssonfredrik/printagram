@@ -6,7 +6,7 @@ import type { Faq } from '@/seo/text';
  * landing.pricing so both pages say the same thing.
  */
 export const pricing = {
-  title: 'Pricing',
+  title: 'Pricing: one flat price per photo book',
   lead: 'An Inbunden photo book costs {price} as a print-ready PDF, whatever the number of photos or pages. No subscription, no account fee. Printed books are on the way.',
   cardsTitle: 'What you can order',
   included: {
@@ -58,6 +58,14 @@ export const pricing = {
   },
   faqTitle: 'Questions about the price',
   faq: [
+    {
+      q: 'What does a photo book cost?',
+      a: 'At Inbunden the print-ready PDF costs {price}, whatever the number of photos or pages. Printing is paid to the printer you choose. As a rough guide, printed photo books from the big services start at around 99 kr for a small book and rise with size and page count. See [the comparison](guideCompare).',
+    },
+    {
+      q: 'What is the cheapest way to get a photo book?',
+      a: 'For a thin book, a small softcover from a photo book service is usually cheapest. For a thick book the PDF route is often cheaper: Inbunden charges {price} whether the book has 20 pages or 300, and you can compare print prices before you choose a printer. The [printing guide](guidePrint) names printers that accept a PDF.',
+    },
     {
       q: 'Is there a subscription or an account fee?',
       a: 'No. You pay {price} per book when you order it, and nothing before or after. Your account, your library and the preview are free.',

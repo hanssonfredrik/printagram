@@ -161,6 +161,22 @@ export function structuredData(opts: {
       },
       faq(forFlags(g.faq, cfg)),
     );
+    if (g.howToSteps) {
+      graph.push({
+        '@type': 'HowTo',
+        '@id': `${url}#howto`,
+        name: g.title,
+        description: plainText(fillPrice(g.lead, opts.price)),
+        inLanguage: lang,
+        image,
+        step: g.sections.slice(0, g.howToSteps).map((sec, i) => ({
+          '@type': 'HowToStep',
+          position: i + 1,
+          name: sec.title,
+          text: plainText(fillPrice((sec.paragraphs ?? []).join(' '), opts.price)),
+        })),
+      });
+    }
     graph.push(
       breadcrumbs(url, site, lang, t, [
         ['guides', t.guides.breadcrumb],

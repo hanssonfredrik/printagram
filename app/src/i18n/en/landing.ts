@@ -53,6 +53,10 @@ export const landing = {
       city: 'Night bus home',
     },
   },
+  captions: {
+    title: 'A photo book with your captions',
+    text: 'What you wrote under each post is part of the memory. Inbunden can print the caption and the date under every photo, straight from your Instagram export. Turn them on or off for the whole book and compare in the preview. See [how to make an Instagram photo book with captions](guideInstagramBook).',
+  },
   pricing: {
     title: 'Pricing',
     intro: 'One price for the PDF, however many photos and pages your book has.',

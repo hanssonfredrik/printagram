@@ -54,11 +54,11 @@ describe('screens (against the in-memory test API)', () => {
     // Every guide is linked from the home page.
     expect(
       screen
-        .getByRole('link', { name: 'How to make a photo book from your Instagram' })
+        .getByRole('link', { name: 'How to make an Instagram photo book with captions' })
         .getAttribute('href'),
     ).toBe('/guides/instagram-photo-book');
     expect(
-      screen.getByRole('link', { name: 'How to make a photo book from Google Photos' }),
+      screen.getByRole('link', { name: 'Google Photos photo book: prices and alternatives' }),
     ).toBeTruthy();
   });
 
@@ -189,7 +189,7 @@ describe('screens (against the in-memory test API)', () => {
 
   it('pricing: the page shows the PDF price, the examples and the FAQ in both languages', async () => {
     renderAt('/pricing');
-    expect(await screen.findByRole('heading', { level: 1, name: 'Pricing' })).toBeTruthy();
+    expect(await screen.findByRole('heading', { level: 1, name: 'Pricing: one flat price per photo book' })).toBeTruthy();
     expect(screen.getByText(/costs €9 as a print-ready PDF/)).toBeTruthy();
     expect(screen.getAllByText('€9').length).toBeGreaterThanOrEqual(3);
     expect(screen.getByText('Is there a subscription or an account fee?')).toBeTruthy();
@@ -202,7 +202,7 @@ describe('screens (against the in-memory test API)', () => {
     );
     cleanup();
     renderAt('/sv/priser');
-    expect(await screen.findByRole('heading', { level: 1, name: 'Priser' })).toBeTruthy();
+    expect(await screen.findByRole('heading', { level: 1, name: 'Priser: ett fast pris per fotobok' })).toBeTruthy();
     expect(screen.getByText(/kostar 89 kr som tryckfärdig PDF/)).toBeTruthy();
     expect(screen.getByText('från 299 kr')).toBeTruthy();
     await waitFor(() =>
@@ -572,7 +572,7 @@ describe('public pages: navigation and search metadata', () => {
     expect(
       await screen.findByRole('heading', {
         level: 1,
-        name: 'How to download your Instagram data (photos and posts)',
+        name: 'Download all your Instagram photos and posts',
       }),
     ).toBeTruthy();
     // The export steps come from the same text as the in-app export guide.
@@ -580,7 +580,7 @@ describe('public pages: navigation and search metadata', () => {
     expect(screen.getByRole('heading', { name: 'How big is the ZIP?' })).toBeTruthy();
     await waitFor(() =>
       expect(document.title).toBe(
-        'How to download your Instagram data (photos and posts) · Inbunden',
+        'Download all your Instagram photos and posts · Inbunden',
       ),
     );
     expect(document.querySelector('link[rel="canonical"]')?.getAttribute('href')).toBe(

@@ -1,9 +1,11 @@
 import { useNavigate } from 'react-router';
-import { Button, Card } from '@/components/ui';
+import { Button, Card, StepCard } from '@/components/ui';
+import { GuideScreen } from '@/components/guideArt';
+import { exportScreens } from '@/components/guideScreens';
 import { PageLink } from '@/components/PageLink';
 import { Rich } from '@/components/Rich';
 import { UpdatedDate } from '@/components/UpdatedDate';
-import { useT } from '@/i18n';
+import { useLang, useT } from '@/i18n';
 import { useDraft } from '@/state/draft';
 import { useConfig } from '@/state/session';
 import { useMoney, usePriceList } from '@/state/price';
@@ -116,8 +118,10 @@ function Section({ sec }: { sec: GuideSection }) {
   const bullets = sec.bullets
     ?.map((b) => (typeof b === 'string' ? { text: b, when: undefined } : b))
     .filter((b) => featureOn(b.when, cfg));
-  const steps =
-    sec.steps ?? (sec.exportSteps ? t.exportFlow.guide.steps[sec.exportSteps] : undefined);
+  const lang = useLang((l) => l.lang);
+  const steps = sec.steps;
+  const exportSteps = sec.exportSteps ? t.exportFlow.guide.steps[sec.exportSteps] : undefined;
+  const shots = sec.exportSteps ? exportScreens(lang)[sec.exportSteps] : [];
   return (
     <section className="stack stack-12">
       <h2 className="h3">{sec.title}</h2>
@@ -172,6 +176,21 @@ function Section({ sec }: { sec: GuideSection }) {
             </p>
           )}
         </div>
+      )}
+      {exportSteps && sec.exportSteps && (
+        <ol className={s.steps}>
+          {exportSteps.map((st, i) => (
+            <li key={st.title}>
+              <StepCard
+                n={i + 1}
+                title={st.title}
+                text={st.text}
+                shot={shots[i] ? <GuideScreen spec={shots[i]} /> : ''}
+                shotAspect={sec.exportSteps === 'mobile' ? '9 / 16' : '4 / 3'}
+              />
+            </li>
+          ))}
+        </ol>
       )}
       {steps && (
         <ol className={s.steps}>

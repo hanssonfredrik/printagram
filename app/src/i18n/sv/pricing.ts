@@ -1,7 +1,7 @@
 import type { Messages } from '../en';
 
 export const pricing: Messages['pricing'] = {
-  title: 'Priser',
+  title: 'Priser: ett fast pris per fotobok',
   lead: 'En fotobok från Inbunden kostar {price} som tryckfärdig PDF, oavsett antal bilder eller sidor. Ingen prenumeration, ingen kontoavgift. Tryckta böcker är på väg.',
   cardsTitle: 'Det här kan du beställa',
   included: {
@@ -53,6 +53,14 @@ export const pricing: Messages['pricing'] = {
   },
   faqTitle: 'Frågor om priset',
   faq: [
+    {
+      q: 'Vad kostar en fotobok?',
+      a: 'Hos Inbunden kostar den tryckfärdiga PDF:en {price}, oavsett antal bilder och sidor. Trycket betalar du till det tryckeri du väljer. Som riktmärke börjar tryckta fotoböcker hos de stora tjänsterna på ungefär 99 kr för en liten bok, och priset stiger med format och sidantal. Se [jämförelsen](guideCompare).',
+    },
+    {
+      q: 'Vad är billigaste sättet att göra en fotobok på nätet?',
+      a: 'För en tunn bok är en liten häftad bok från en fotobokstjänst oftast billigast. För en tjock bok blir PDF-vägen ofta billigare: Inbunden tar {price} oavsett om boken har 20 eller 300 sidor, och du kan jämföra tryckpriser innan du väljer tryckeri. [Guiden om att trycka](guidePrint) nämner tryckerier som tar emot en PDF.',
+    },
     {
       q: 'Finns det en prenumeration eller kontoavgift?',
       a: 'Nej. Du betalar {price} per bok när du beställer den, och inget före eller efter. Kontot, biblioteket och förhandsvisningen är gratis.',

@@ -97,7 +97,7 @@ The site takes **real payments**. Stripe runs with live keys (`pk_live_…`), so
 
 ### 2a. Search engines and AI search
 
-The public pages (landing, pricing, about, guides, privacy, terms; English at `/`, Swedish at `/sv/...`) are listed in `app/src/seo/routes.ts`. The deploy workflow prerenders them to static HTML (`scripts/prerender.ts`), so crawlers that don't run JavaScript, such as GPTBot, ClaudeBot and PerplexityBot, see the full text. The build also writes `robots.txt`, `sitemap.xml`, `llms.txt`, `llms-full.txt` (every public page as Markdown) and the share images: one per language for the ordinary pages (`og-image-en.jpg`, `og-image-sv.jpg`, a screenshot of that landing page) and a title card per guide and language (`og-image-<guideKey>-<lang>.jpg`). URLs with a trailing slash (`/about/`, `/sv/guider/`) answer `301` to the canonical URL without it. The browser hydrates the static HTML instead of redrawing it.
+The public pages (landing, pricing, about, guides, privacy, terms; English at `/`, Swedish at `/sv/...`) are listed in `app/src/seo/routes.ts`. The deploy workflow prerenders them to static HTML (`scripts/prerender.ts`), so crawlers that don't run JavaScript, such as GPTBot, ClaudeBot and PerplexityBot, see the full text. The build also writes `robots.txt`, `sitemap.xml`, `llms.txt`, `llms-full.txt` (every public page as Markdown) and the share images: one per language for the ordinary pages (`og-image-en.jpg`, `og-image-sv.jpg`, a screenshot of that landing page) and a title card per guide and language (`og-image-<guideKey>-<lang>.jpg`). URLs with a trailing slash (`/about/`, `/sv/guider/`) should answer `301` to the canonical URL without it; on 18 November 2026 the live site answered `200`, and the canonical tag covers it until that is found. The browser hydrates the static HTML instead of redrawing it.
 
 App screens (`APP_ROUTES` in `app/src/seo/routes.ts`: `/books`, `/start`, …) get the SPA shell with `noindex`. Every other unknown URL gets a real **404** status with the not-found page (`404.html`), so Search Console shows no soft 404s. A new app route must be added to `APP_ROUTES`, or it will 404 when opened directly; a test checks this against the router.
 
@@ -116,7 +116,7 @@ After the first deploy with these changes:
 
 **The Christmas guide** (`/guides/christmas-photo-book`) talks about print deadlines in mid-December. Check it still reads right each autumn and bump its `updated` date.
 
-**The comparison guide** (`/guides/instagram-photo-book-services-compared`) states other services' prices and features as checked on 5 October 2026. Recheck them every few months and update `updated` for `guideCompare` in `app/src/seo/routes.ts`.
+**The comparison guide** (`/guides/instagram-photo-book-services-compared`) states other services' prices and features as checked on 18 November 2026. The printing guide, the prints guide and the Google Photos guide carry dated third-party prices too. Recheck them every few months and update `updated` for `guideCompare` in `app/src/seo/routes.ts`.
 
 **Prices in the static HTML** come from the live `/api/config` at build time. If you change prices with app settings, redeploy (or re-run the workflow) so the prerendered pages match. English pages show euros and the Swedish `/sv/...` pages show kronor, each with its own Product offer.
 
