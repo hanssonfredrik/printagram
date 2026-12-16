@@ -7,7 +7,7 @@ export const seo: Messages['seo'] = {
     landing: {
       title: 'Inbunden: fotobok av ditt Instagram som tryckfärdig PDF',
       description:
-        'Gör en fotobok av dina Instagram-inlägg, med bildtexter och datum. Välj bilderna, vi gör layouten och du laddar ner en tryckfärdig PDF. Ett fast pris.',
+        'Gör en fotobok av dina Instagram-inlägg, med bildtexter och datum. Fungerar med privata konton. Du får en tryckfärdig PDF till ett fast pris.',
     },
     pricing: {
       title: 'Priser: ett fast pris för din fotobok som PDF',

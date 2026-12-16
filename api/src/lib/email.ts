@@ -1,4 +1,4 @@
-import { fmtDate, type Lang } from '@printagram/shared';
+import { fmtDate, INSTAGRAM_EXPORT_URL, type Lang } from '@printagram/shared';
 import { config } from './config.js';
 
 export interface Mail {
@@ -89,6 +89,9 @@ const TEXT = {
         'Date range: All time · Format: JSON · Media quality: the highest option. Tap Start export. Instagram may ask for your password.',
         'Instagram emails you a download link, usually within a few hours, sometimes a day or two. The link works for four days.',
       ],
+      shortcut:
+        'You can also open the export page directly, with all time, JSON and the highest quality already set. Then follow steps 2 and 3 and choose Start export.',
+      shortcutLink: "Open Instagram's export page",
       button: 'Upload the ZIP when it arrives',
       footer: 'Sent from inbunden.com at your request.',
       uploadHere: 'Upload it here when it arrives:',
@@ -162,10 +165,13 @@ const TEXT = {
       steps: [
         'Instagram-appen: profil → meny (☰) → Inställningar och aktivitet → Kontocenter → Din information och dina behörigheter → Exportera din information → Skapa export.',
         'Välj bara din Instagram-profil och tryck på Nästa. Välj sedan Exportera till enhet.',
-        'Tryck på Anpassa information, bocka ur allt och bocka sedan i Inlägg under Din Instagram-aktivitet (i vissa versioner heter det Media).',
-        'Datumintervall: hela perioden · Format: JSON · Mediekvalitet: den högsta. Tryck på Starta export. Instagram kan be om ditt lösenord.',
+        'Tryck på Anpassa information, bocka ur allt och bocka sedan i Medieobjekt under Din Instagram-aktivitet (i vissa versioner heter det Inlägg).',
+        'Datumintervall: hela perioden · Format: JSON · Mediakvalitet: den högsta. Tryck på Starta export. Instagram kan be om ditt lösenord.',
         'Instagram mejlar dig en nedladdningslänk, oftast inom några timmar, ibland efter en dag eller två. Länken fungerar i fyra dagar.',
       ],
+      shortcut:
+        'Du kan också öppna exportsidan direkt, med hela perioden, JSON och högsta kvalitet redan valda. Följ sedan steg 2 och 3 och välj Starta export.',
+      shortcutLink: 'Öppna Instagrams exportsida',
       button: 'Ladda upp ZIP-filen när den kommer',
       footer: 'Skickat från inbunden.com på din begäran.',
       uploadHere: 'Ladda upp den här när den kommer:',
@@ -243,10 +249,13 @@ export const templates = {
         lang,
         t.title,
         t.steps.map((s, i) => p(`<strong>${i + 1}.</strong> ${s}`)).join('') +
+          p(
+            `${t.shortcut} <a href="${INSTAGRAM_EXPORT_URL.replaceAll('&', '&amp;')}">${t.shortcutLink}</a>`,
+          ) +
           button(url, t.button),
         t.footer,
       ),
-      text: `${t.subject}\n\n${t.steps.map((s, i) => `${i + 1}. ${s}`).join('\n')}\n\n${t.uploadHere} ${url}\n`,
+      text: `${t.subject}\n\n${t.steps.map((s, i) => `${i + 1}. ${s}`).join('\n')}\n\n${t.shortcut}\n${INSTAGRAM_EXPORT_URL}\n\n${t.uploadHere} ${url}\n`,
     };
   },
   googleSteps(to: string, url: string, lang: Lang = 'en'): Mail {

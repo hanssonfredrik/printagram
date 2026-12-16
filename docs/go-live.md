@@ -116,7 +116,7 @@ After the first deploy with these changes:
 
 **The Christmas guide** (`/guides/christmas-photo-book`) talks about print deadlines in mid-December. Check it still reads right each autumn and bump its `updated` date.
 
-**The comparison guide** (`/guides/instagram-photo-book-services-compared`) states other services' prices and features as checked on 18 November 2026. The printing guide, the prints guide and the Google Photos guide carry dated third-party prices too. Recheck them every few months and update `updated` for `guideCompare` in `app/src/seo/routes.ts`.
+**The comparison guide** (`/guides/instagram-photo-book-services-compared`) states other services' prices and features as checked on 18 November 2026. The printing guide, the prints guide and the Google Photos guide carry dated third-party prices too. The printing guide also lists printers that take one copy, checked on 16 December 2026. Recheck them every few months and update `updated` for `guideCompare` in `app/src/seo/routes.ts`.
 
 **Prices in the static HTML** come from the live `/api/config` at build time. If you change prices with app settings, redeploy (or re-run the workflow) so the prerendered pages match. English pages show euros and the Swedish `/sv/...` pages show kronor, each with its own Product offer.
 

@@ -8,10 +8,10 @@ export const landing: Messages['landing'] = {
   testModeTitle: 'Betalningarna är i testläge. Inga pengar dras.',
   hero: {
     title: 'Ditt Instagram som fotobok.',
-    lead: 'Inbunden gör dina Instagram-inlägg till en tryckfärdig fotobok. Välj bilderna från ett år, en resa eller ett första år. Vi gör layouten och du får en PDF att spara. Tryckta böcker kommer snart.',
+    lead: 'Inbunden gör dina Instagram-inlägg till en tryckfärdig fotobok, och det fungerar med privata konton. Välj bilderna från ett år, en resa eller ett första år. Vi gör layouten och du får en PDF att spara. Tryckta böcker kommer snart.',
     price: (price: string) => `PDF ${price}`,
     noPassword:
-      'Vi ber aldrig om ditt Instagram-lösenord. Du laddar ner dina bilder från Instagram och laddar upp filen här.',
+      'Vi ber aldrig om ditt Instagram-lösenord, och du behöver inte göra kontot offentligt. Du laddar ner dina bilder från Instagram och laddar upp filen här.',
   },
   how: {
     title: 'Så funkar det',
@@ -104,8 +104,8 @@ export const landing: Messages['landing'] = {
       when: 'connect',
     },
     {
-      q: 'Fungerar privata konton?',
-      a: 'Ja. Exporten fungerar för privata konton också, och ditt konto förblir privat.',
+      q: 'Måste mitt Instagram-konto vara offentligt för att använda Inbunden?',
+      a: 'Nej. Inbunden fungerar med privata konton. Du laddar ner dina egna inlägg från Instagram och laddar upp filen hos oss, så kontot kan vara privat hela tiden.',
     },
     {
       q: 'Hur lång tid tar exporten från Instagram?',

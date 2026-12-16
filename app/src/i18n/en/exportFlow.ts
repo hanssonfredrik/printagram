@@ -60,6 +60,10 @@ export const exportFlow = {
         },
       ],
     },
+    shortcutTitle: 'Skip the first steps',
+    shortcutText:
+      "This link opens Instagram's export page with All time, JSON and the highest quality already set. Pick your profile if Instagram asks, then Export to device. Under Customize information, choose only your posts as in step 5, then choose Start export. If the link doesn't open the export page, follow all the steps below.",
+    shortcutButton: "Open Instagram's export page",
     nextTitle: 'What happens next',
     nextBody:
       'Instagram emails you a download link, usually within a few hours. Sometimes it takes a day or two, and officially it can take up to 30 days. The link only works for four days, so download the ZIP as soon as it arrives and come back here. No email? Check your spam folder, or look under Available downloads in Export your information.',

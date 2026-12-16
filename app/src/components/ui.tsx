@@ -36,6 +36,8 @@ export interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
   size?: Size;
   block?: boolean;
   to?: string;
+  /** External address, opens in a new tab. */
+  href?: string;
   ref?: Ref<HTMLButtonElement>;
 }
 
@@ -45,6 +47,7 @@ export function Button({
   block,
   className,
   to,
+  href,
   children,
   ...rest
 }: ButtonProps) {
@@ -60,6 +63,13 @@ export function Button({
       <Link to={to} className={cls}>
         {children}
       </Link>
+    );
+  }
+  if (href) {
+    return (
+      <a href={href} target="_blank" rel="noopener noreferrer" className={cls}>
+        {children}
+      </a>
     );
   }
   return (

@@ -161,7 +161,7 @@ export const guides: GuidesMessages = {
       faq: [
         {
           q: 'Can I make a photo book from a private Instagram account?',
-          a: 'Yes. Instagram’s data export works for private accounts, and your account stays private.',
+          a: 'Yes. Inbunden works with private accounts, and you don’t have to make yours public. You download your own posts with Instagram’s data export and upload the file.',
         },
         {
           q: 'Can I print my Instagram photos with captions?',
@@ -269,7 +269,7 @@ export const guides: GuidesMessages = {
                 'Shown when you start an order',
               ],
             ],
-            note: 'Sizes and page counts are from Google’s help page on 18 November 2026. The help page says "Pricing varies" and lists no prices, so the softcover figure is from a Google blog post from 2021 and may have changed.',
+            note: 'Sizes and page counts are from [Google’s help page](https://support.google.com/photos/answer/9079710) on 18 November 2026. The help page says "Pricing varies" and lists no prices, so the softcover figure is from a Google blog post from 2021 and may have changed.',
           },
         },
         {
@@ -450,19 +450,19 @@ export const guides: GuidesMessages = {
             head: ['Printer', 'Price', 'Closest sizes', 'File requirements'],
             rows: [
               [
-                'Blurb (PDF to Book)',
+                '[Blurb (PDF to Book)](https://www.blurb.com/pdf-to-book)',
                 '7 × 7 in: softcover $17, hardcover $32. 8 × 10 in: softcover $24, hardcover $41. Extra pages cost more',
                 '7 × 7 in (18 × 18 cm), 8 × 10 in (20 × 25 cm), 12 × 12 in',
                 'An even number of pages',
               ],
               [
-                'Lulu',
+                '[Lulu](https://www.lulu.com/create/print-books)',
                 '8.5 × 8.5 in hardcover from $14.76',
                 '8.5 × 8.5 in (216 × 216 mm)',
                 'The cover is a separate one-page PDF with back, spine and front. Bleed of 0.125 in',
               ],
               [
-                'PrestoPhoto',
+                '[PrestoPhoto](https://www.prestophoto.com/)',
                 'A base price per book plus a price per page',
                 '8 × 8, 8.5 × 8.5, 8.5 × 11 in and A4 portrait',
                 'sRGB recommended, bleed of 1/8 in. The first page can be the cover',
@@ -470,6 +470,12 @@ export const guides: GuidesMessages = {
             ],
             note: 'From each printer’s own website on 18 November 2026. Prices are per copy without shipping and change. Check the printer’s current file specification before you upload.',
           },
+        },
+        {
+          title: 'Square 21 cm books in Europe',
+          paragraphs: [
+            '[Printhub](https://www.printhub.eu/own-books-square21-printing) in Poland lists 210 × 210 mm as a standard size, so the square Inbunden book does not have to be scaled there. It prints softcovers from 1 copy and hardcovers from 2, and delivers across Europe. It asks for a bleed of 2 mm and a cover made from its own template. Ask how they want the file, since the Inbunden PDF has 4 mm of bleed and the cover as its first page. Checked 16 December 2026. We have not printed a test copy there.',
+          ],
         },
         {
           title: 'In Sweden',
@@ -651,10 +657,34 @@ export const guides: GuidesMessages = {
             caption: 'Instagram photo formats and how large they print',
             head: ['Format', 'Pixels', 'Sharp (300 ppi)', 'Good (200 ppi)', 'Print size that fits'],
             rows: [
-              ['Square 1:1', '1080 × 1080', '3.6 × 3.6 in (9 × 9 cm)', '5.4 × 5.4 in (14 × 14 cm)', '4 × 4 or 5 × 5 in'],
-              ['Portrait 4:5', '1080 × 1350', '3.6 × 4.5 in (9 × 11 cm)', '5.4 × 6.8 in (14 × 17 cm)', '4 × 5 in'],
-              ['Portrait 3:4', '1080 × 1440', '3.6 × 4.8 in (9 × 12 cm)', '5.4 × 7.2 in (14 × 18 cm)', '3 × 4 in, or 4.5 × 6 in'],
-              ['Landscape 1.91:1', '1080 × 566', '3.6 × 1.9 in (9 × 5 cm)', '5.4 × 2.8 in (14 × 7 cm)', '4 × 6 in with a border or a crop'],
+              [
+                'Square 1:1',
+                '1080 × 1080',
+                '3.6 × 3.6 in (9 × 9 cm)',
+                '5.4 × 5.4 in (14 × 14 cm)',
+                '4 × 4 or 5 × 5 in',
+              ],
+              [
+                'Portrait 4:5',
+                '1080 × 1350',
+                '3.6 × 4.5 in (9 × 11 cm)',
+                '5.4 × 6.8 in (14 × 17 cm)',
+                '4 × 5 in',
+              ],
+              [
+                'Portrait 3:4',
+                '1080 × 1440',
+                '3.6 × 4.8 in (9 × 12 cm)',
+                '5.4 × 7.2 in (14 × 18 cm)',
+                '3 × 4 in, or 4.5 × 6 in',
+              ],
+              [
+                'Landscape 1.91:1',
+                '1080 × 566',
+                '3.6 × 1.9 in (9 × 5 cm)',
+                '5.4 × 2.8 in (14 × 7 cm)',
+                '4 × 6 in with a border or a crop',
+              ],
             ],
             note: 'Sizes are rounded. Instagram has supported 3:4 since May 2025. A 4 × 4 inch print of a square Instagram photo has about 270 pixels per inch, and a 5 × 5 inch print about 216.',
           },
@@ -668,11 +698,31 @@ export const guides: GuidesMessages = {
             caption: 'Square prints, checked 18 November 2026',
             head: ['Service', 'Square sizes', 'What the site says about price'],
             rows: [
-              ['Photobox (UK)', '4 × 4 and 5 × 5 in', 'Priced per print, with £3.99 standard delivery'],
-              ['Snapfish (US)', '4 × 4, 5 × 5 and 8 × 8 in', 'Prints "from $0.25"'],
-              ['Social Print Studio (US)', '4 × 4 and 5 × 5 in', 'Sold in sets. Says it ships worldwide'],
-              ['Mpix (US)', '4 × 4 and 5 × 5 in', 'Print sets starting at $14.00'],
-              ['Smartphoto (Sweden)', '10 × 10, 11 × 11 and 13 × 13 cm', '10 × 10 cm: 1.49 kr each for 10 to 49 prints'],
+              [
+                '[Photobox (UK)](https://www.photobox.co.uk/)',
+                '4 × 4 and 5 × 5 in',
+                'Priced per print, with £3.99 standard delivery',
+              ],
+              [
+                '[Snapfish (US)](https://www.snapfish.com/)',
+                '4 × 4, 5 × 5 and 8 × 8 in',
+                'Prints "from $0.25"',
+              ],
+              [
+                '[Social Print Studio (US)](https://socialprintstudio.com/)',
+                '4 × 4 and 5 × 5 in',
+                'Sold in sets. Says it ships worldwide',
+              ],
+              [
+                '[Mpix (US)](https://www.mpix.com/)',
+                '4 × 4 and 5 × 5 in',
+                'Print sets starting at $14.00',
+              ],
+              [
+                '[Smartphoto (Sweden)](https://www.smartphoto.se/bilder-fotoforstoring-fotohaften/kvadratiska-bilder)',
+                '10 × 10, 11 × 11 and 13 × 13 cm',
+                '10 × 10 cm: 1.49 kr each for 10 to 49 prints',
+              ],
             ],
             note: 'From each service’s own website on 18 November 2026. We could not see every regular price, so treat this as a list of where to look, not a price comparison.',
           },
@@ -976,72 +1026,72 @@ export const guides: GuidesMessages = {
             rows: [
               [
                 'Inbunden',
-                'Upload Instagram’s data export (any account, private ones too)',
+                'Upload Instagram’s data export. Any account, private ones too. It does not have to be public',
                 '{price} for the PDF, any number of pages',
                 'Print-ready PDF, laid out from your posts with captions',
               ],
               [
-                'MySocialBook',
+                '[MySocialBook](https://www.mysocialbook.com/pages/instagram-book-photobook)',
                 'Connects to Instagram. Creator or Business accounts only',
                 'Says from $12. Books have 25 to 500 pages',
                 'Printed book, soft or hard cover',
               ],
               [
-                'LikeBound',
+                '[LikeBound](https://likebound.com/)',
                 'Says it reads a public profile from its username, no login. A private account has to be made public for a while',
                 'From 319 kr on the Swedish site, hardcover 28 × 21.5 cm',
                 'Printed book, printed in the USA, free shipping',
               ],
               [
-                'PixxiBook',
+                '[PixxiBook](https://pixxibook.com/instagram-book)',
                 'Says you enter the address of your Instagram. Public content only',
                 'From €32.50 for a 50-page hardcover',
                 'Printed book',
               ],
               [
-                'Squared.one',
+                '[Squared.one](https://www.squared.one/instagram-photo-book)',
                 'Says you connect your Instagram account. Account type not stated',
                 'Softcover from 203 kr on the Swedish site, at least 20 pages',
                 'Printed book',
               ],
               [
-                'Inkifi',
+                '[Inkifi](https://inkifi.com/us/photo-books/instagram-photo-book.html)',
                 'Says it connects directly to your Instagram account. Account type not stated',
                 'Softcover from £18.49, 24 to 200 pages',
                 'Printed book',
               ],
               [
-                'Chatbooks',
+                '[Chatbooks](https://chatbooks.com/)',
                 'No Instagram import since 2024. Upload from your phone',
                 '$26 for a 6 × 6 inch softcover with 20 to 60 pages',
                 'Printed book, ships to Sweden',
               ],
               [
-                'Once Upon',
+                '[Once Upon](https://onceupon.photo/)',
                 'Upload from phone, computer or Google Photos',
                 '210 kr for a 20 × 20 cm softcover with 20 pages',
                 'Printed book',
               ],
               [
-                'ifolor',
+                '[ifolor](https://www.ifolor.se/)',
                 'Upload from phone or computer',
                 'From 99 kr for a 13 × 13 cm gift book',
                 'Printed book, optional e-book (ePub). Says it has no PDF',
               ],
               [
-                'CEWE',
+                '[CEWE](https://www.cewe.se/)',
                 'Upload. Suggests the Instagram folder on your phone',
                 'From 99 kr for a 15 × 15 cm book with 26 pages',
                 'Printed book',
               ],
               [
-                'Smartphoto',
+                '[Smartphoto](https://www.smartphoto.se/)',
                 'Upload from phone, computer, Google Photos or Facebook',
                 'From 109 kr (Mini)',
                 'Printed book, printed in Belgium',
               ],
               [
-                'Fotoklok',
+                '[Fotoklok](https://fotoklok.se/)',
                 'Upload',
                 '199 kr for a 15 × 20 cm softcover with 28 pages',
                 'Printed book, printed in Sweden. Also prints your own PDF',
@@ -1096,7 +1146,7 @@ export const guides: GuidesMessages = {
         },
         {
           q: 'Which Instagram photo book works with a private account?',
-          a: 'Inbunden does, because you download your own data from Instagram and upload it. Services that read a public profile ask you to make the account public for a while, and services that connect through Instagram’s API need a Creator or Business account.',
+          a: 'Inbunden works with private accounts, and you don’t have to make yours public. You download your own data from Instagram and upload it. Services that read a public profile ask you to make the account public for a while, and services that connect through Instagram’s API need a Creator or Business account.',
         },
         {
           q: 'What is the cheapest way to make a photo book from Instagram?',
@@ -1112,12 +1162,12 @@ export const guides: GuidesMessages = {
       title: 'Why Instagram photo book import stopped working',
       description:
         'Meta closed the Instagram Basic Display API on 4 December 2024, so photo book apps can no longer read personal accounts. What still works in 2026.',
-      lead: 'Photo book apps lost their Instagram import on 4 December 2024, when Meta closed the Instagram Basic Display API. Since then Instagram only lets outside apps read Creator and Business accounts. A personal account still has three routes to a book: download your own data from Instagram, send your posts to Google Photos, or use a service that reads public profiles.',
+      lead: 'Photo book apps lost their Instagram import on 4 December 2024, when Meta closed the Instagram Basic Display API. Since then Instagram only lets outside apps read Creator and Business accounts. Inbunden is not affected, because we read your own data export, and that works with every account, private ones included. A personal account still has three routes to a book: download your own data from Instagram, send your posts to Google Photos, or use a service that reads public profiles.',
       sections: [
         {
           title: 'What happened',
           paragraphs: [
-            'Until 2024, a photo book app could ask you to log in to Instagram and then fetch your photos through the Instagram Basic Display API. On 4 September 2024 Meta announced that this API would close, and on 4 December 2024 it did. Meta offered no replacement for personal accounts.',
+            'Until 2024, a photo book app could ask you to log in to Instagram and then fetch your photos through the Instagram Basic Display API. On 4 September 2024 [Meta announced](https://developers.facebook.com/blog/post/2024/09/04/update-on-instagram-basic-display-api/) that this API would close, and on 4 December 2024 it did. Meta offered no replacement for personal accounts.',
             'What remains is the Instagram API for professional accounts. Meta’s documentation says the people using an app built on it must have an Instagram professional account, which means Creator or Business.',
             'Chatbooks, which had imported photos from Instagram, told its customers in October 2024 that it could no longer pull their Instagram photos, captions and dates, and now works from uploaded photos.',
           ],

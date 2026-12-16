@@ -67,6 +67,10 @@ export const pricing = {
       a: 'For a thin book, a small softcover from a photo book service is usually cheapest. For a thick book the PDF route is often cheaper: Inbunden charges {price} whether the book has 20 pages or 300, and you can compare print prices before you choose a printer. The [printing guide](guidePrint) names printers that accept a PDF.',
     },
     {
+      q: 'Does it cost more if my Instagram account is private?',
+      a: 'No, the price is {price} for everyone. Inbunden works with private accounts, and you don’t have to make yours public. You upload your own [Instagram export](guideInstagramExport).',
+    },
+    {
       q: 'Is there a subscription or an account fee?',
       a: 'No. You pay {price} per book when you order it, and nothing before or after. Your account, your library and the preview are free.',
     },

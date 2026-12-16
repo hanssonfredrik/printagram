@@ -8,6 +8,7 @@ import { useDraft } from '@/state/draft';
 import { useSession } from '@/state/session';
 import { api } from '@/services';
 import { useLang, useT } from '@/i18n';
+import { INSTAGRAM_EXPORT_URL } from '@printagram/shared';
 
 export function ExportGuide() {
   const nav = useNavigate();
@@ -55,6 +56,12 @@ export function ExportGuide() {
             { value: 'desktop', label: g.onComputer },
           ]}
         />
+        <Banner tone="info" title={g.shortcutTitle}>
+          <p style={{ margin: '0 0 12px' }}>{g.shortcutText}</p>
+          <Button size="md" href={INSTAGRAM_EXPORT_URL}>
+            {g.shortcutButton}
+          </Button>
+        </Banner>
         <div className="stack stack-12">
           {g.steps[tab].map(({ title, text }, i) => (
             <StepCard

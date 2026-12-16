@@ -9,10 +9,10 @@ export const landing = {
   testModeTitle: 'Payments are in test mode. No money is taken.',
   hero: {
     title: 'Your Instagram as a photo book.',
-    lead: 'Inbunden turns your Instagram posts into a print‑ready photo book. Pick the photos from a year, a trip or a first year. We lay out the pages and you get a PDF to keep. Printed books are coming soon.',
+    lead: 'Inbunden turns your Instagram posts into a print‑ready photo book, and it works with private accounts. Pick the photos from a year, a trip or a first year. We lay out the pages and you get a PDF to keep. Printed books are coming soon.',
     price: (price: string) => `PDF ${price}`,
     noPassword:
-      'We never ask for your Instagram password. You download your photos from Instagram and upload the file here.',
+      'We never ask for your Instagram password, and you don’t have to make your account public. You download your photos from Instagram and upload the file here.',
   },
   how: {
     title: 'How it works',
@@ -107,8 +107,8 @@ export const landing = {
       when: 'connect',
     },
     {
-      q: 'Do private accounts work?',
-      a: 'Yes. The export works for private accounts too, and your account stays private.',
+      q: 'Does my Instagram account have to be public to use Inbunden?',
+      a: 'No. Inbunden works with private accounts. You download your own posts from Instagram and upload the file to us, so your account can stay private the whole time.',
     },
     {
       q: 'How long does the Instagram export take?',

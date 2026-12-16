@@ -77,8 +77,14 @@ describe('screens (against the in-memory test API)', () => {
     fireEvent.click(screen.getByText('Show me how'));
     expect(await screen.findByText('Get your photos from Instagram')).toBeTruthy();
     expect(screen.getByText('Choose Posts only')).toBeTruthy();
+    // The shortcut is there for phones and computers.
+    expect(screen.getByRole('link', { name: "Open Instagram's export page" })).toBeTruthy();
     fireEvent.click(screen.getByText('On a computer'));
     expect(await screen.findByText('Open Instagram settings')).toBeTruthy();
+    const shortcut = screen.getByRole('link', { name: "Open Instagram's export page" });
+    expect(shortcut.getAttribute('href')).toContain('format=JSON');
+    // `sections` would lock every category, so people could not pick only their posts.
+    expect(shortcut.getAttribute('href')).not.toContain('sections');
     fireEvent.click(screen.getByText("I've requested my export"));
     expect(await screen.findByText('Instagram is preparing your photos')).toBeTruthy();
     fireEvent.click(screen.getByText('I have the ZIP. Upload it'));

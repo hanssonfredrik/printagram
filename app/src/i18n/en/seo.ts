@@ -7,7 +7,7 @@ export const seo = {
     landing: {
       title: 'Inbunden: Instagram photo book as a print-ready PDF',
       description:
-        'Turn your Instagram posts into a photo book with captions and dates. Pick the photos, we lay out the pages, you download a print-ready PDF. One flat price.',
+        'Turn your Instagram posts into a photo book with captions and dates. Works with private accounts. You get a print-ready PDF for one flat price.',
     },
     pricing: {
       title: 'Pricing: one flat price for your photo book PDF',

@@ -118,7 +118,7 @@ export const guides: Messages['guides'] = {
       faq: [
         {
           q: 'Kan jag göra en fotobok av ett privat Instagram-konto?',
-          a: 'Ja. Instagrams dataexport fungerar för privata konton, och ditt konto förblir privat.',
+          a: 'Ja. Inbunden fungerar med privata konton, och du behöver inte göra kontot offentligt. Du laddar ner dina egna inlägg med Instagrams dataexport och laddar upp filen.',
         },
         {
           q: 'Kan jag få en fotobok med text under bilderna?',
@@ -230,7 +230,7 @@ export const guides: Messages['guides'] = {
                 'Visas när du påbörjar en beställning',
               ],
             ],
-            note: 'Format och sidantal kommer från Googles hjälpsida den 18 november 2026. Hjälpsidan säger bara att priset varierar och listar inga priser, så uppgiften om häftade böcker är från ett blogginlägg från Google 2021 och kan ha ändrats.',
+            note: 'Format och sidantal kommer från [Googles hjälpsida](https://support.google.com/photos/answer/9079710) den 18 november 2026. Hjälpsidan säger bara att priset varierar och listar inga priser, så uppgiften om häftade böcker är från ett blogginlägg från Google 2021 och kan ha ändrats.',
           },
         },
         {
@@ -393,8 +393,8 @@ export const guides: Messages['guides'] = {
     guidePrint: {
       title: 'Trycka fotobok från PDF: så skriver du ut den',
       description:
-        'Var du kan trycka en fotobok från en egen PDF i Sverige, vad det kostar, vad tryckeriet behöver veta om format och utfall, och hur du skriver ut den hemma.',
-      lead: 'En fotobok som PDF kan du trycka hos ett tryckeri som tar emot egna tryckfärdiga filer, till exempel Fotoklok, Crimson eller Solentro, eller hos ett digitaltryckeri där du bor. En PDF från Inbunden är tryckfärdig som den är: varje sida har det färdiga formatet (210 × 210 mm eller 210 × 280 mm) plus 4 mm utfall, och färgerna är märkta som sRGB. Berätta för tryckeriet vilket format det är, att utfallet redan finns med, och vilket papper och vilken bindning du vill ha.',
+        'Var du kan trycka en fotobok från en egen PDF, även i ett enda exemplar, vad det kostar och vad tryckeriet behöver veta om format, utfall och omslag.',
+      lead: 'Du kan trycka en fotobok från en egen PDF i ett enda exemplar hos till exempel Printhub, BoD eller PrintItEasy, som levererar till Sverige. I Sverige tar Fotoklok (minst 3 exemplar), Crimson och Solentro emot egna filer, och det gör många digitaltryckerier på orten också. En PDF från Inbunden är tryckfärdig som den är: varje sida har det färdiga formatet (210 × 210 mm eller 210 × 280 mm) plus 4 mm utfall, och färgerna är märkta som sRGB. Berätta för tryckeriet vilket format det är, att utfallet redan finns med, och vilket papper och vilken bindning du vill ha.',
       sections: [
         {
           title: 'Tryckerier i Sverige som tar emot en egen PDF',
@@ -406,21 +406,21 @@ export const guides: Messages['guides'] = {
             head: ['Tryckeri', 'Minsta antal', 'Pris', 'Leveranstid', 'Format och filkrav'],
             rows: [
               [
-                'Fotoklok',
+                '[Fotoklok](https://fotoklok.se/fotobok/fotobok-egen-pdf/)',
                 '3 exemplar',
                 '200 × 200 mm: häftad 239 kr med 28 sidor, inbunden 279 kr med 20 sidor, sedan 6 kr per sida',
                 'Produktion 2 till 5 arbetsdagar plus frakt. Frakt 49 till 79 kr, eller hämta i Skene',
                 '200 × 200 eller 200 × 280 mm. Sidantalet ska vara delbart med 4, högst 200 sidor. Omslaget gör du i deras redigerare',
               ],
               [
-                'Crimson',
+                '[Crimson](https://crimson.se/produkter/fotobocker/fotobok-eget-tryckoriginal)',
                 'Anges inte',
                 'Offert utifrån format, material och antal',
                 'Anges inte. Gratis att hämta i Hägersten, Stockholm',
                 'Mallar för 20 × 20, 28 × 28, A4 och A5. RGB och utfall på 2 mm',
               ],
               [
-                'Solentro',
+                '[Solentro](https://www.solentro.se/)',
                 'Anges inte',
                 'Offert för eget material',
                 'Normalt 1 till 2 veckor. Frakt 79 kr för en bok',
@@ -429,6 +429,46 @@ export const guides: Messages['guides'] = {
             ],
             note: 'Uppgifterna kommer från varje tryckeris egen webbplats den 18 november 2026. Priserna är per exemplar utan frakt och ändras. Fråga tryckeriet innan du beställer, särskilt om format och omslag.',
           },
+        },
+        {
+          title: 'Trycka ett enda exemplar',
+          paragraphs: [
+            'De här tre trycker utomlands och skriver att de trycker från ett exemplar. Priset ser du i deras kalkylatorer innan du beställer. Printhub och BoD har 21 × 21 cm bland sina format, så den kvadratiska boken från Inbunden behöver inte skalas om där.',
+          ],
+          table: {
+            caption: 'Trycka en fotobok i ett exemplar, kontrollerat 16 december 2026',
+            head: ['Tryckeri', 'Minsta antal', 'Format', 'Filkrav', 'Trycks i'],
+            rows: [
+              [
+                '[Printhub](https://www.printhub.se/Tryckning-av-bocker)',
+                '1 med mjuk pärm, 2 med hård pärm',
+                '210 × 210 mm, A4 med flera',
+                'PDF med utfall på 2 mm. Omslaget görs efter deras mall. Klammerhäftat går från 4 till 56 sidor',
+                'Polen, leverans i hela Europa',
+              ],
+              [
+                '[BoD](https://www.bod.se/trycka-en-bok)',
+                '1',
+                '21 × 21 cm, 21 × 29,7 cm med flera',
+                'Två PDF-filer, en för sidorna och en för omslaget. Mjuk eller hård pärm från 24 sidor, häfte från 4 till 48 sidor',
+                'Tyskland',
+              ],
+              [
+                '[PrintItEasy](https://printiteasy.eu/sv/boktryck/fotobok-2/)',
+                '1',
+                'Väljs i deras kalkylator',
+                'PDF i CMYK med utfall på 3 mm. Omslaget är en egen fil',
+                'Nederländerna, leverans i hela Europa',
+              ],
+            ],
+            note: 'Uppgifterna kommer från varje tryckeris egen webbplats den 16 december 2026. Vi har inte provtryckt hos dem.',
+          },
+        },
+        {
+          title: 'Fråga om omslaget och färgen',
+          paragraphs: [
+            'PDF:en från Inbunden har omslaget som första sida, sRGB-färg och 4 mm utfall. Tryckerierna ovan vill ofta ha omslaget som en egen fil, och PrintItEasy vill ha CMYK. Fråga dem om de kan anpassa filen, eller gör omslaget i deras eget verktyg.',
+          ],
         },
         {
           title: 'Få formatet att stämma',
@@ -498,7 +538,7 @@ export const guides: Messages['guides'] = {
       faq: [
         {
           q: 'Var kan jag trycka en fotobok från en egen PDF?',
-          a: 'Fotoklok, Crimson och Solentro skriver att de trycker fotoböcker från kundens egen PDF (kontrollerat 18 november 2026). Ett digitaltryckeri där du bor kan också göra det. Fråga alltid om format, sidantal och omslag först.',
+          a: 'Printhub, BoD och PrintItEasy trycker från ett exemplar (kontrollerat 16 december 2026). Fotoklok, Crimson och Solentro skriver att de trycker fotoböcker från kundens egen PDF (kontrollerat 18 november 2026). Ett digitaltryckeri där du bor kan också göra det. Fråga alltid om format, sidantal och omslag först.',
         },
         {
           q: 'Vad kostar det att trycka en fotobok från PDF?',
@@ -506,7 +546,7 @@ export const guides: Messages['guides'] = {
         },
         {
           q: 'Kan jag trycka bara ett exemplar?',
-          a: 'Det beror på tryckeriet. Fotoklok kräver minst 3 exemplar för en egen PDF. Många digitaltryckerier trycker ett enda, men styckpriset blir högre.',
+          a: 'Ja. Printhub, BoD och PrintItEasy skriver att de trycker från ett exemplar. Hos Printhub gäller det böcker med mjuk pärm, för hård pärm är minsta antalet 2. Fotoklok kräver minst 3 exemplar för en egen PDF.',
         },
         {
           q: 'Kan jag trycka PDF:en på vilket tryckeri som helst?',
@@ -612,9 +652,21 @@ export const guides: Messages['guides'] = {
             head: ['Format', 'Pixlar', 'Skarpt (300 ppi)', 'Bra (200 ppi)', 'Passar kopia'],
             rows: [
               ['Kvadrat 1:1', '1080 × 1080', '9 × 9 cm', '14 × 14 cm', '10 × 10 eller 13 × 13 cm'],
-              ['Stående 4:5', '1080 × 1350', '9 × 11 cm', '14 × 17 cm', '10 × 13 eller 13 × 18 cm, beskärs lite'],
+              [
+                'Stående 4:5',
+                '1080 × 1350',
+                '9 × 11 cm',
+                '14 × 17 cm',
+                '10 × 13 eller 13 × 18 cm, beskärs lite',
+              ],
               ['Stående 3:4', '1080 × 1440', '9 × 12 cm', '14 × 18 cm', '10 × 13 cm, 9 × 12 cm'],
-              ['Liggande 1,91:1', '1080 × 566', '9 × 5 cm', '14 × 7 cm', '10 × 15 cm med vit kant eller beskärning'],
+              [
+                'Liggande 1,91:1',
+                '1080 × 566',
+                '9 × 5 cm',
+                '14 × 7 cm',
+                '10 × 15 cm med vit kant eller beskärning',
+              ],
             ],
             note: 'Måtten är avrundade. 3:4 finns på Instagram sedan maj 2025. En kopia i 10 × 10 cm av en kvadratisk Instagram-bild får ungefär 274 pixlar per tum, och en i 13 × 13 cm ungefär 211.',
           },
@@ -629,21 +681,41 @@ export const guides: Messages['guides'] = {
             head: ['Fotolabb', 'Kvadratiska storlekar', 'Pris', 'Frakt'],
             rows: [
               [
-                'Smartphoto',
+                '[Smartphoto](https://www.smartphoto.se/bilder-fotoforstoring-fotohaften/kvadratiska-bilder)',
                 '10 × 10, 11 × 11, 13 × 13 cm',
                 '10 × 10: 1,49 kr styck vid 10 till 49 bilder, 1,39 kr vid 50 till 99',
                 '49 till 59 kr',
               ],
-              ['Önskefoto', '10 × 10, 13 × 13 cm', '10 × 10 från 1,59 kr styck', '65 kr'],
               [
-                'OdenLab',
+                '[Önskefoto](https://www.onskefoto.se/framkalla-bilder)',
+                '10 × 10, 13 × 13 cm',
+                '10 × 10 från 1,59 kr styck',
+                '65 kr',
+              ],
+              [
+                '[OdenLab](https://www.odenlab.se/digitala-fotokopior/kvadratiska-bilder/)',
                 '10 × 10 upp till 30 × 30 cm',
                 '10 × 10: 4 kr styck från 2 bilder, 3,50 kr vid 100',
                 'Inte kontrollerat',
               ],
-              ['ifolor', '10 × 10 cm', '99 kr för 24 bilder (ungefär 4 kr styck)', 'Inte kontrollerat'],
-              ['Pixum', '10 × 10 och 13 × 13 cm som retrobilder', 'Set om 25 bilder från 289 kr', '69 kr'],
-              ['CEWE', '12,7 × 12,7 cm', 'Set om 16 bilder från 159 kr', 'Tillkommer'],
+              [
+                '[ifolor](https://www.ifolor.se/)',
+                '10 × 10 cm',
+                '99 kr för 24 bilder (ungefär 4 kr styck)',
+                'Inte kontrollerat',
+              ],
+              [
+                '[Pixum](https://www.pixum.se/)',
+                '10 × 10 och 13 × 13 cm som retrobilder',
+                'Set om 25 bilder från 289 kr',
+                '69 kr',
+              ],
+              [
+                '[CEWE](https://www.cewe.se/bilder/framkalla-instagram-bilder.html)',
+                '12,7 × 12,7 cm',
+                'Set om 16 bilder från 159 kr',
+                'Tillkommer',
+              ],
             ],
             note: 'Priserna är från varje labbs egen webbplats den 18 november 2026, inklusive moms, och ändras ofta. Kampanjer är inte medräknade. Kolla hos labbet innan du beställer.',
           },
@@ -947,72 +1019,72 @@ export const guides: Messages['guides'] = {
             rows: [
               [
                 'Inbunden',
-                'Ladda upp Instagrams dataexport (alla konton, även privata)',
+                'Ladda upp Instagrams dataexport. Alla konton, även privata. Kontot behöver inte vara offentligt',
                 '{price} för PDF:en, oavsett antal sidor',
                 'Tryckfärdig PDF med layout från dina inlägg, med bildtexter',
               ],
               [
-                'MySocialBook',
+                '[MySocialBook](https://www.mysocialbook.com/pages/instagram-book-photobook)',
                 'Ansluter till Instagram. Bara kreatörs- och företagskonton',
                 'Anger från 12 dollar. Böckerna har 25 till 500 sidor',
                 'Tryckt bok, mjuk eller hård pärm',
               ],
               [
-                'LikeBound',
+                '[LikeBound](https://likebound.com/sv-SE/)',
                 'Skriver att de läser en offentlig profil utifrån användarnamnet, utan inloggning. Ett privat konto måste göras offentligt en stund',
                 'Från 319 kr, inbunden 28 × 21,5 cm',
                 'Tryckt bok, trycks i USA, fri frakt',
               ],
               [
-                'PixxiBook',
+                '[PixxiBook](https://pixxibook.com/instagram-book)',
                 'Skriver att du anger adressen till ditt Instagram. Bara offentligt innehåll',
                 'Från 32,50 euro för en inbunden bok med 50 sidor',
                 'Tryckt bok',
               ],
               [
-                'Squared.one',
+                '[Squared.one](https://www.squared.one/instagram-photo-book)',
                 'Skriver att du ansluter ditt Instagram-konto. Kontotyp anges inte',
                 'Häftad från 203 kr, minst 20 sidor',
                 'Tryckt bok',
               ],
               [
-                'Inkifi',
+                '[Inkifi](https://inkifi.com/us/photo-books/instagram-photo-book.html)',
                 'Skriver att de ansluter direkt till ditt Instagram-konto. Kontotyp anges inte',
                 'Häftad från 18,49 pund, 24 till 200 sidor',
                 'Tryckt bok',
               ],
               [
-                'Chatbooks',
+                '[Chatbooks](https://chatbooks.com/)',
                 'Ingen Instagram-import sedan 2024. Ladda upp från mobilen',
                 '26 dollar för en häftad bok på 15 × 15 cm med 20 till 60 sidor',
                 'Tryckt bok, skickas till Sverige',
               ],
               [
-                'Once Upon',
+                '[Once Upon](https://onceupon.photo/sv-se)',
                 'Ladda upp från mobil, dator eller Google Foto',
                 '210 kr för en häftad bok på 20 × 20 cm med 20 sidor',
                 'Tryckt bok',
               ],
               [
-                'ifolor',
+                '[ifolor](https://www.ifolor.se/)',
                 'Ladda upp från mobil eller dator',
                 'Från 99 kr för en presentbok på 13 × 13 cm',
                 'Tryckt bok, e-bok (ePub) som tillval. Skriver att de inte har PDF',
               ],
               [
-                'CEWE',
+                '[CEWE](https://www.cewe.se/)',
                 'Ladda upp. Tipsar om Instagram-mappen i mobilen',
                 'Från 99 kr för en bok på 15 × 15 cm med 26 sidor',
                 'Tryckt bok',
               ],
               [
-                'Smartphoto',
+                '[Smartphoto](https://www.smartphoto.se/)',
                 'Ladda upp från mobil, dator, Google Foto eller Facebook',
                 'Från 109 kr (Mini)',
                 'Tryckt bok, trycks i Belgien',
               ],
               [
-                'Fotoklok',
+                '[Fotoklok](https://fotoklok.se/)',
                 'Ladda upp',
                 '199 kr för en häftad bok på 15 × 20 cm med 28 sidor',
                 'Tryckt bok, trycks i Sverige. Trycker även din egen PDF',
@@ -1067,7 +1139,7 @@ export const guides: Messages['guides'] = {
         },
         {
           q: 'Vilken fotobok från Instagram fungerar med ett privat konto?',
-          a: 'Inbunden gör det, eftersom du laddar ner din egen data från Instagram och laddar upp den. Tjänster som läser en offentlig profil ber dig göra kontot offentligt en stund, och tjänster som ansluter via Instagrams API kräver ett kreatörs- eller företagskonto.',
+          a: 'Inbunden fungerar med privata konton, och du behöver inte göra kontot offentligt. Du laddar ner din egen data från Instagram och laddar upp den. Tjänster som läser en offentlig profil ber dig göra kontot offentligt en stund, och tjänster som ansluter via Instagrams API kräver ett kreatörs- eller företagskonto.',
         },
         {
           q: 'Vad är billigaste sättet att göra en fotobok av Instagram?',
@@ -1083,12 +1155,12 @@ export const guides: Messages['guides'] = {
       title: 'Därför slutade importen från Instagram fungera',
       description:
         'Meta stängde Instagram Basic Display API den 4 december 2024, så fotoboksappar kan inte längre läsa personliga konton. Det här fungerar fortfarande 2026.',
-      lead: 'Fotoboksappar förlorade sin import från Instagram den 4 december 2024, när Meta stängde Instagram Basic Display API. Sedan dess låter Instagram bara utomstående appar läsa kreatörs- och företagskonton. Ett personligt konto har fortfarande tre vägar till en bok: ladda ner din egen data från Instagram, skicka inläggen till Google Foto eller använda en tjänst som läser offentliga profiler.',
+      lead: 'Fotoboksappar förlorade sin import från Instagram den 4 december 2024, när Meta stängde Instagram Basic Display API. Sedan dess låter Instagram bara utomstående appar läsa kreatörs- och företagskonton. Inbunden påverkas inte, eftersom vi läser din egen dataexport, och det fungerar med alla konton, även privata. Ett personligt konto har fortfarande tre vägar till en bok: ladda ner din egen data från Instagram, skicka inläggen till Google Foto eller använda en tjänst som läser offentliga profiler.',
       sections: [
         {
           title: 'Vad som hände',
           paragraphs: [
-            'Fram till 2024 kunde en fotoboksapp be dig logga in på Instagram och sedan hämta dina bilder via Instagram Basic Display API. Den 4 september 2024 meddelade Meta att det skulle stängas, och den 4 december 2024 stängdes det. Meta erbjöd ingen ersättning för personliga konton.',
+            'Fram till 2024 kunde en fotoboksapp be dig logga in på Instagram och sedan hämta dina bilder via Instagram Basic Display API. Den 4 september 2024 [meddelade Meta](https://developers.facebook.com/blog/post/2024/09/04/update-on-instagram-basic-display-api/) att det skulle stängas, och den 4 december 2024 stängdes det. Meta erbjöd ingen ersättning för personliga konton.',
             'Kvar finns Instagrams API för professionella konton. Enligt Metas dokumentation måste de som använder en app som bygger på det ha ett professionellt Instagram-konto, alltså ett kreatörs- eller företagskonto.',
             'Chatbooks, som hade hämtat bilder från Instagram, skrev till sina kunder i oktober 2024 att de inte längre kunde hämta bilder, bildtexter och datum från Instagram. Nu utgår de från uppladdade bilder.',
           ],

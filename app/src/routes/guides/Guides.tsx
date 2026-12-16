@@ -158,7 +158,7 @@ function Section({ sec }: { sec: GuideSection }) {
                   {row.map((cell, i) =>
                     i === 0 ? (
                       <th key={i} scope="row">
-                        {cell}
+                        <Text text={cell} />
                       </th>
                     ) : (
                       <td key={i}>

@@ -97,7 +97,10 @@ const initial = {
   source: null,
   adding: false,
   acct: 'pro' as AccountKind,
-  guideTab: 'mobile' as const,
+  /** The export guide starts on the steps for the device people are using. */
+  guideTab: (globalThis.matchMedia?.('(hover: hover) and (pointer: fine)').matches
+    ? 'desktop'
+    : 'mobile') as 'mobile' | 'desktop',
   email: '',
   returnSentTo: null,
   libraryId: null,

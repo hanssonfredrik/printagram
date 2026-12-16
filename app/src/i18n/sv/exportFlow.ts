@@ -26,12 +26,12 @@ export const exportFlow: Messages['exportFlow'] = {
           text: 'Välj din Instagram-profil (bocka ur eventuella Facebook-konton) och tryck på Nästa. Välj sedan Exportera till enhet.',
         },
         {
-          title: 'Välj bara Inlägg',
-          text: 'Tryck på Anpassa information, bocka ur allt och bocka sedan i Inlägg under Din Instagram-aktivitet. I vissa versioner heter det Media.',
+          title: 'Välj bara Medieobjekt',
+          text: 'Tryck på Anpassa information, bocka ur allt och bocka sedan i Medieobjekt under Din Instagram-aktivitet. I vissa versioner heter det Inlägg.',
         },
         {
           title: 'Välj inställningar och starta',
-          text: 'Välj hela perioden under Datumintervall, JSON under Format och den högsta kvaliteten under Mediekvalitet. Kontrollera e-postadressen för aviseringen och tryck på Starta export. Instagram kan be om ditt lösenord för att bekräfta.',
+          text: 'Välj hela perioden under Datumintervall, JSON under Format och den högsta kvaliteten under Mediakvalitet. Kontrollera e-postadressen för aviseringen och tryck på Starta export. Instagram kan be om ditt lösenord för att bekräfta.',
         },
       ],
       desktop: [
@@ -52,15 +52,19 @@ export const exportFlow: Messages['exportFlow'] = {
           text: 'Välj bara din Instagram-profil och klicka på Nästa. Välj sedan Exportera till enhet.',
         },
         {
-          title: 'Välj bara Inlägg',
-          text: 'Klicka på Anpassa information, bocka ur allt och bocka sedan i Inlägg under Din Instagram-aktivitet. I vissa versioner heter det Media.',
+          title: 'Välj bara Medieobjekt',
+          text: 'Klicka på Anpassa information, bocka ur allt och bocka sedan i Medieobjekt under Din Instagram-aktivitet. I vissa versioner heter det Inlägg.',
         },
         {
           title: 'Välj inställningar och starta',
-          text: 'Välj hela perioden under Datumintervall, JSON under Format och den högsta kvaliteten under Mediekvalitet. Klicka på Starta export. Instagram kan be om ditt lösenord för att bekräfta.',
+          text: 'Välj hela perioden under Datumintervall, JSON under Format och den högsta kvaliteten under Mediakvalitet. Klicka på Starta export. Instagram kan be om ditt lösenord för att bekräfta.',
         },
       ],
     },
+    shortcutTitle: 'Hoppa över de första stegen',
+    shortcutText:
+      'Länken öppnar Instagrams exportsida där hela perioden, JSON och högsta kvalitet redan är valda. Välj din profil om Instagram frågar och sedan Exportera till enhet. Under Anpassa information väljer du bara dina inlägg som i steg 5. Välj sedan Starta export. Om länken inte öppnar exportsidan följer du alla stegen nedan.',
+    shortcutButton: 'Öppna Instagrams exportsida',
     nextTitle: 'Vad händer sedan?',
     nextBody:
       'Instagram mejlar dig en nedladdningslänk, oftast inom några timmar. Ibland tar det en dag eller två, och officiellt kan det ta upp till 30 dagar. Länken fungerar bara i fyra dagar, så ladda ner ZIP-filen så fort den kommer och kom tillbaka hit. Inget mejl? Kolla skräpposten, eller titta under Tillgängliga nedladdningar i Exportera din information.',

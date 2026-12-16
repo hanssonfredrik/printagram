@@ -235,10 +235,15 @@ describe('public copy', () => {
   it('only links to pages that exist', () => {
     for (const lang of ['en', 'sv'] as const) {
       for (const s of strings(lang)) {
-        for (const m of s.matchAll(LINK_MARKUP)) expect(PAGE_KEYS).toContain(m[2]);
+        for (const [, , url, key] of s.matchAll(LINK_MARKUP)) {
+          if (!url) expect(PAGE_KEYS).toContain(key);
+        }
+        // Anything that looks like a link but doesn't parse would show its markup to the reader.
+        expect(s.replace(LINK_MARKUP, ''), s).not.toContain('](');
       }
     }
     expect(plainText('See [the guide](guidePrint).')).toBe('See the guide.');
+    expect(plainText('See [Lulu](https://www.lulu.com/create/print-books).')).toBe('See Lulu.');
   });
 
   it('has no em dashes or spaced en dashes (house style)', () => {

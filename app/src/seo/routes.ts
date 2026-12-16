@@ -38,15 +38,15 @@ export interface PublicPage {
 }
 
 export const PAGES: Record<PageKey, PublicPage> = {
-  landing: { paths: { en: '/', sv: '/sv' }, priority: 1, updated: '2026-11-18' },
-  pricing: { paths: { en: '/pricing', sv: '/sv/priser' }, priority: 0.8, updated: '2026-11-18' },
+  landing: { paths: { en: '/', sv: '/sv' }, priority: 1, updated: '2026-12-16' },
+  pricing: { paths: { en: '/pricing', sv: '/sv/priser' }, priority: 0.8, updated: '2026-12-16' },
   about: { paths: { en: '/about', sv: '/sv/om' }, priority: 0.6, updated: '2026-10-05' },
   guides: { paths: { en: '/guides', sv: '/sv/guider' }, priority: 0.7, updated: '2026-11-18' },
   guideInstagramBook: {
     paths: { en: '/guides/instagram-photo-book', sv: '/sv/guider/fotobok-av-instagram' },
     priority: 0.8,
     published: '2026-09-30',
-    updated: '2026-11-18',
+    updated: '2026-12-16',
   },
   guideInstagramExport: {
     paths: { en: '/guides/download-instagram-data', sv: '/sv/guider/ladda-ner-instagram-data' },
@@ -76,19 +76,19 @@ export const PAGES: Record<PageKey, PublicPage> = {
     paths: { en: '/guides/google-photos-photo-book', sv: '/sv/guider/fotobok-fran-google-foto' },
     priority: 0.7,
     published: '2026-10-30',
-    updated: '2026-11-18',
+    updated: '2026-12-16',
   },
   guidePrint: {
     paths: { en: '/guides/print-your-photo-book', sv: '/sv/guider/skriv-ut-din-fotobok' },
     priority: 0.7,
     published: '2026-09-30',
-    updated: '2026-11-18',
+    updated: '2026-12-16',
   },
   guidePrintPhotos: {
     paths: { en: '/guides/print-instagram-photos', sv: '/sv/guider/skriva-ut-instagrambilder' },
     priority: 0.7,
     published: '2026-10-05',
-    updated: '2026-11-18',
+    updated: '2026-12-16',
   },
   guideYearBook: {
     paths: { en: '/guides/yearly-photo-book', sv: '/sv/guider/arsbok-fotobok' },
@@ -115,7 +115,7 @@ export const PAGES: Record<PageKey, PublicPage> = {
     },
     priority: 0.8,
     published: '2026-10-05',
-    updated: '2026-11-18',
+    updated: '2026-12-16',
   },
   guideImportStopped: {
     paths: {
@@ -124,7 +124,7 @@ export const PAGES: Record<PageKey, PublicPage> = {
     },
     priority: 0.7,
     published: '2026-11-18',
-    updated: '2026-11-18',
+    updated: '2026-12-16',
   },
   guideInstagramPdf: {
     paths: { en: '/guides/instagram-to-pdf', sv: '/sv/guider/instagram-till-pdf' },

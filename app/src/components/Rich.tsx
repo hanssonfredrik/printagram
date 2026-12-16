@@ -5,16 +5,21 @@ import { LINK_MARKUP } from '@/seo/text';
 
 /**
  * Renders copy that may contain `[text](pageKey)` links as crawlable links to public pages in
- * the current language. Unknown keys render as plain text.
+ * the current language, and `[text](https://...)` as links to other sites, opened in a new tab.
+ * Unknown keys render as plain text.
  */
 export function Rich({ text }: { text: string }) {
   const parts: ReactNode[] = [];
   let last = 0;
   for (const m of text.matchAll(LINK_MARKUP)) {
-    const [all, label, key, hash] = m;
+    const [all, label, url, key, hash] = m;
     parts.push(text.slice(last, m.index));
     parts.push(
-      PAGE_KEYS.includes(key as PageKey) ? (
+      url ? (
+        <a key={m.index} href={url} target="_blank" rel="noopener">
+          {label}
+        </a>
+      ) : PAGE_KEYS.includes(key as PageKey) ? (
         <PageLink key={m.index} page={key as PageKey} hash={hash}>
           {label}
         </PageLink>

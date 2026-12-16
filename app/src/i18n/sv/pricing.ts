@@ -62,6 +62,10 @@ export const pricing: Messages['pricing'] = {
       a: 'För en tunn bok är en liten häftad bok från en fotobokstjänst oftast billigast. För en tjock bok blir PDF-vägen ofta billigare: Inbunden tar {price} oavsett om boken har 20 eller 300 sidor, och du kan jämföra tryckpriser innan du väljer tryckeri. [Guiden om att trycka](guidePrint) nämner tryckerier som tar emot en PDF.',
     },
     {
+      q: 'Kostar det mer om mitt Instagram-konto är privat?',
+      a: 'Nej, priset är {price} för alla. Inbunden fungerar med privata konton, och du behöver inte göra kontot offentligt. Du laddar upp din egen [export från Instagram](guideInstagramExport).',
+    },
+    {
       q: 'Finns det en prenumeration eller kontoavgift?',
       a: 'Nej. Du betalar {price} per bok när du beställer den, och inget före eller efter. Kontot, biblioteket och förhandsvisningen är gratis.',
     },

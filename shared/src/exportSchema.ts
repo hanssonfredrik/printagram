@@ -14,6 +14,15 @@
  *    the UI can count them).
  */
 
+/**
+ * Opens Instagram's export page with all time, JSON and the higher media quality
+ * already set (and locked). Tested on a computer 16 Dec 2026. Do not add `sections`:
+ * it ticks and locks every category, so people could no longer pick only their posts.
+ * See docs/instagram-access-update-2026-12.md.
+ */
+export const INSTAGRAM_EXPORT_URL =
+  'https://accountscenter.instagram.com/info_and_permissions/dyi?source=external&account_type=1&format=JSON&quality=HIGH&date_range=ALL_TIME';
+
 export interface RawMedia {
   uri: string;
   creation_timestamp?: number;

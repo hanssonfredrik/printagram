@@ -1,5 +1,8 @@
-/** `[text](pageKey)` or `[text](pageKey#hash)` in copy: a link to a public page (components/Rich). */
-export const LINK_MARKUP = /\[([^\]]+)\]\(([A-Za-z]+)(?:#([\w-]+))?\)/g;
+/**
+ * `[text](pageKey)` or `[text](pageKey#hash)` in copy: a link to a public page. `[text](https://...)`:
+ * a link to a source on another site. Rendered by components/Rich. Groups: text, URL, key, hash.
+ */
+export const LINK_MARKUP = /\[([^\]]+)\]\((?:(https:\/\/[^\s()]+)|([A-Za-z]+)(?:#([\w-]+))?)\)/g;
 
 /** Copy with its link markup removed, for meta tags, JSON-LD and llms.txt. */
 export function plainText(text: string): string {
