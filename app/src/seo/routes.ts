@@ -52,7 +52,7 @@ export const PAGES: Record<PageKey, PublicPage> = {
     paths: { en: '/guides/download-instagram-data', sv: '/sv/guider/ladda-ner-instagram-data' },
     priority: 0.8,
     published: '2026-09-30',
-    updated: '2026-11-18',
+    updated: '2026-12-16',
   },
   guideExportProblems: {
     paths: {
@@ -61,7 +61,7 @@ export const PAGES: Record<PageKey, PublicPage> = {
     },
     priority: 0.6,
     published: '2026-10-05',
-    updated: '2026-11-18',
+    updated: '2026-12-16',
   },
   guideSaveInstagram: {
     paths: {
@@ -70,7 +70,7 @@ export const PAGES: Record<PageKey, PublicPage> = {
     },
     priority: 0.7,
     published: '2026-10-25',
-    updated: '2026-11-18',
+    updated: '2026-12-16',
   },
   guideGooglePhotos: {
     paths: { en: '/guides/google-photos-photo-book', sv: '/sv/guider/fotobok-fran-google-foto' },

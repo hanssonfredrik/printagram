@@ -102,7 +102,7 @@ export const guides: Messages['guides'] = {
         {
           title: 'Om något går fel',
           bullets: [
-            'Exporten kom som HTML, eller saknar inlägg: formatet ska vara JSON och Inlägg ska vara ibockat. [Problem med Instagram-exporten](guideExportProblems) går igenom varje fall.',
+            'Exporten kom som HTML, eller saknar inlägg: formatet ska vara JSON och Medieobjekt ska vara ibockat. [Problem med Instagram-exporten](guideExportProblems) går igenom varje fall.',
             'Mejlet från Instagram kom aldrig: titta under Tillgängliga nedladdningar i Exportera din information, och i skräpposten.',
             'En bild ser mjuk ut i förhandsvisningen: ge den en mindre plats, till exempel en sida med två eller fyra bilder.',
             'Ordningen är fel: dra bilderna eller sidorna på plats. Exporten behåller publiceringsdatumen, så det händer mest med bilder som valts från Google Foto.',
@@ -150,14 +150,14 @@ export const guides: Messages['guides'] = {
       title: 'Ladda ner alla dina bilder från Instagram',
       description:
         'Steg för steg: begär en kopia av dina Instagram-inlägg i Kontocenter, välj rätt format och kvalitet och ladda ner ZIP-filen när Instagram mejlar dig.',
-      lead: 'Du kan ladda ner allt du har lagt upp på Instagram via Kontocenter → Din information och dina behörigheter → Exportera din information. Välj Inlägg, hela perioden, JSON och högsta mediekvalitet. Instagram mejlar sedan en nedladdningslänk, oftast inom några timmar. Länken fungerar i fyra dagar. Inbunden läser ZIP-filen som den är och gör en fotobok av dina inlägg.',
+      lead: 'Du kan ladda ner allt du har lagt upp på Instagram via Kontocenter → Din information och dina behörigheter → Exportera din information. Välj Medieobjekt, hela perioden, JSON och högsta mediekvalitet. Instagram mejlar sedan en nedladdningslänk, oftast inom några timmar. Länken fungerar i fyra dagar. Inbunden läser ZIP-filen som den är och gör en fotobok av dina inlägg.',
       sections: [
         {
           title: 'Innan du börjar',
           bullets: [
             'Det fungerar för alla konton: personliga, privata, kreatörs- och företagskonton.',
             'Instagram kan be om ditt lösenord för att bekräfta begäran. Du skriver det hos Instagram, aldrig hos Inbunden.',
-            'Välj bara Inlägg. Filen blir mycket mindre, och det är bara dina inlägg Inbunden behöver.',
+            'Välj bara Medieobjekt. Filen blir mycket mindre, och det är bara dina inlägg Inbunden behöver.',
           ],
         },
         { title: 'I mobilen (Instagram-appen)', exportSteps: 'mobile' },
@@ -181,7 +181,7 @@ export const guides: Messages['guides'] = {
       faq: [
         {
           q: 'Hur laddar man ner sin Instagram-data?',
-          a: 'Öppna Kontocenter i Instagram, gå till Din information och dina behörigheter och välj Exportera din information. Välj Inlägg, hela perioden, JSON och högsta mediekvalitet. Instagram mejlar en länk till en ZIP-fil.',
+          a: 'Öppna Kontocenter i Instagram, gå till Din information och dina behörigheter och välj Exportera din information. Välj Medieobjekt, hela perioden, JSON och högsta mediekvalitet. Instagram mejlar en länk till en ZIP-fil.',
         },
         {
           q: 'Kan jag ladda ner alla bilder från Instagram på en gång?',
@@ -189,7 +189,7 @@ export const guides: Messages['guides'] = {
         },
         {
           q: 'Varför fungerar inte Instagram-exporten?',
-          a: 'Oftast var formatet HTML i stället för JSON, Inlägg var inte ibockat eller så hade länken gått ut efter fyra dagar. [Problem med Instagram-exporten](guideExportProblems) går igenom varje fall.',
+          a: 'Oftast var formatet HTML i stället för JSON, Medieobjekt var inte ibockat eller så hade länken gått ut efter fyra dagar. [Problem med Instagram-exporten](guideExportProblems) går igenom varje fall.',
         },
         {
           q: 'Hur lång tid tar Instagrams dataexport?',
@@ -201,7 +201,7 @@ export const guides: Messages['guides'] = {
         },
         {
           q: 'Hur stor blir ZIP-filen?',
-          a: 'Det beror på hur mycket du har lagt upp. Med bara Inlägg blir den ofta från några hundra megabyte till några gigabyte. Inbunden tar emot exporter på upp till 8 GB.',
+          a: 'Det beror på hur mycket du har lagt upp. Med bara Medieobjekt blir den ofta från några hundra megabyte till några gigabyte. Inbunden tar emot exporter på upp till 8 GB.',
         },
         {
           q: 'Är det säkert att ladda upp min export?',
@@ -566,7 +566,7 @@ export const guides: Messages['guides'] = {
       title: 'Instagram-exporten fungerar inte? Så löser du det',
       description:
         'Kom Instagram-exporten som HTML, saknar den inlägg, går den inte att öppna eller är den för stor? Vad varje problem betyder och hur du löser det.',
-      lead: 'De flesta problem med Instagrams dataexport beror på tre inställningar: formatet ska vara JSON, Inlägg ska vara ibockat och ZIP-filen ska laddas ner inom fyra dagar. Om något av det blev fel begär du en ny export med rätt inställningar. Det tar bara ett par minuter att be om.',
+      lead: 'De flesta problem med Instagrams dataexport beror på tre inställningar: formatet ska vara JSON, Medieobjekt ska vara ibockat och ZIP-filen ska laddas ner inom fyra dagar. Om något av det blev fel begär du en ny export med rätt inställningar. Det tar bara ett par minuter att be om.',
       sections: [
         {
           title: 'Exporten är i HTML-format',
@@ -577,7 +577,7 @@ export const guides: Messages['guides'] = {
         {
           title: 'Det finns inga inlägg i exporten',
           paragraphs: [
-            'ZIP-filen gick att öppna, men det fanns inget i den. Det händer när Inlägg inte var ibockat. Under Anpassa information bockar du ur allt och bockar i Inlägg under Din Instagram-aktivitet. I vissa versioner av appen heter det Media. Kolla också att du valde din Instagram-profil och inte bara ett Facebook-konto.',
+            'ZIP-filen gick att öppna, men det fanns inget i den. Det händer när Medieobjekt inte var ibockat. Under Anpassa information bockar du ur allt och bockar i Medieobjekt under Din Instagram-aktivitet. I vissa versioner av appen heter det Inlägg. Kolla också att du valde din Instagram-profil och inte bara ett Facebook-konto.',
           ],
         },
         {
@@ -595,7 +595,7 @@ export const guides: Messages['guides'] = {
         {
           title: 'Filen är för stor',
           paragraphs: [
-            'Inbunden tar emot exporter på upp till 8 GB. Är din större begär du den igen med ett eget datumintervall, till exempel ett år i taget, eller med lägre mediekvalitet. Att bara välja Inlägg i stället för all din information gör också filen mycket mindre.',
+            'Inbunden tar emot exporter på upp till 8 GB. Är din större begär du den igen med ett eget datumintervall, till exempel ett år i taget, eller med lägre mediekvalitet. Att bara välja Medieobjekt i stället för all din information gör också filen mycket mindre.',
           ],
         },
         {
@@ -884,14 +884,14 @@ export const guides: Messages['guides'] = {
           title: 'Vad du ska ta med',
           bullets: [
             'Allt: låt all information vara ibockad om du också vill ha meddelanden, kommentarer, stories och följare. Filen blir stor, men det är den enda fullständiga kopian du får.',
-            'Bara bilderna: bocka bara i Inlägg. Filen blir mycket mindre, och det är allt du behöver för en fotobok.',
+            'Bara bilderna: bocka bara i Medieobjekt. Filen blir mycket mindre, och det är allt du behöver för en fotobok.',
             'Hela perioden, JSON och högsta mediekvalitet, oavsett vad du tar med. JSON håller ihop datum och bildtext med varje bild.',
           ],
         },
         {
           title: 'Begär exporten i mobilen',
           paragraphs: [
-            'Stegen nedan väljer bara Inlägg, vilket räcker för en fotobok. Vill du ha en fullständig kopia hoppar du över steg 5 och låter allt vara ibockat.',
+            'Stegen nedan väljer bara Medieobjekt, vilket räcker för en fotobok. Vill du ha en fullständig kopia hoppar du över steg 5 och låter allt vara ibockat.',
           ],
           exportSteps: 'mobile',
         },

@@ -101,7 +101,7 @@ export const exportFlow: Messages['exportFlow'] = {
       },
       empty: {
         title: 'Inga inlägg i exporten',
-        text: 'Filen innehåller inga inlägg. När du begär exporten, se till att Inlägg är ibockat under Din Instagram-aktivitet.',
+        text: 'Filen innehåller inga inlägg. När du begär exporten, se till att Medieobjekt är ibockat under Din Instagram-aktivitet.',
       },
       corrupt: {
         title: 'Vi kunde inte öppna filen',
