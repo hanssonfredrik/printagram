@@ -38,8 +38,8 @@ What we know:
 | 16 Dec 2026, computer, logged out | Instagram asks for a login and keeps every parameter in the return address |
 | 16 Dec 2026, computer, logged in, Swedish, no `import_service` | Works. All time, JSON and higher quality are set and locked. Posts are called "Medieobjekt". |
 | Computer, logged in, `import_service=Dropbox` | Not tested yet |
-| Phone, with and without the Instagram app | Not tested yet |
-| Real export to device: `posts_1.json` or `posts.json`, captions, dates, label language | Requested 16 Dec 2026 through the link (media only, JSON). Waiting for the file. |
+| Phone, button in the export guide | Works, reported 17 Dec 2026. Phone model, and whether the Instagram app was installed, not noted. |
+| Real export to device: `posts_1.json` or `posts.json`, captions, dates, label language | Works. Requested 16 Dec 2026 through the link (media only, JSON, Swedish account), tested 17 Dec. One ZIP of 617 MB with both `posts_1.json` and `posts.json`. Our importer found all 497 posts: 858 photos and 30 videos, no photo missing, 496 captions, 111 carousels, dates from 2012 to 2026. Labels are in Swedish in `posts.json` only. See "Our ZIP importer". |
 | Real transfer to Dropbox or Google Drive: ZIP or loose files, `posts_1.json` or `posts.json`, captions, dates, label language | Not tested yet |
 
 ## Sending photos straight to Inbunden
@@ -62,14 +62,24 @@ Our Google Photos route gets neither captions nor reliable dates. If Level 1 tur
 
 ## Our ZIP importer
 
-No change needed today, but keep an eye on it. Newer exports can hold a `posts.json` next to `posts_1.json`. [One analysis of an export with 211 posts](https://gist.github.com/JoeGermuska/5e0f91b6bee8fb2ee943b141214b9582) found that `posts.json` has wrong dates on older posts and only one image per carousel. We read `posts_1.json`, which is the better file.
+No change needed today, but keep an eye on it. Newer exports can hold a `posts.json` next to `posts_1.json`. We read `posts_1.json`, which is the better file. We compared the two in a real export with 497 posts on 17 December 2026:
 
-Meta's schema file only lists `posts.json`, though. If Meta stops including `posts_1.json`, our upload will say "No posts in this export". Check which files a fresh export contains whenever we run a real one.
+| | `posts_1.json` | `posts.json` |
+| --- | --- | --- |
+| Posts | 497 | 497, the same ones |
+| Dates | Match the month in the folder name for all 489 files that have one | More than a day off for 67 posts. The oldest is from 2015, though the account has posts from 2012. |
+| Captions | 496 | The same text |
+| Carousels | All photos (we did not compare the order with Instagram) | All photos, plus an extra cover image for each of the 111 carousels |
+| Field names | English, also for this Swedish account | In the account's language ("Bildtext", "Skapades") |
+
+[An earlier analysis of an export with 211 posts](https://gist.github.com/JoeGermuska/5e0f91b6bee8fb2ee943b141214b9582) also found wrong dates in `posts.json`, but only one image per carousel. We did not see that.
+
+Meta's schema file only lists `posts.json`, though. If Meta stops including `posts_1.json`, our upload will say "No posts in this export". `posts.json` could then work as a fallback, with wrong dates on some older posts and field names in many languages to handle. Check which files a fresh export contains whenever we run a real one.
 
 ## Next steps
 
-1. Run the link tests and one real transfer, and fill in the table above.
-2. Done: a button in the export guide, on phones and computers, and a link in the email with the steps. We have no recorded phone test yet, so the text sends people to the manual steps if the link doesn't open the export page.
+1. Run the remaining link tests and one real transfer, and fill in the table above. The real export to device is done.
+2. Done: a button in the export guide, on phones and computers, and a link in the email with the steps. The text still sends people to the manual steps if the link doesn't open the export page.
 3. Send the questions below to Meta and apply to the registry.
 4. Decide on a Dropbox or Google Drive import, or our own import API, when the answers are in.
 
